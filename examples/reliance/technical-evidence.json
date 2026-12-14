@@ -14,57 +14,56 @@
       },
       "eligible": false,
       "failed_preholdout_gates": [
-        "training_net",
         "validation_drawdown"
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": 0.021851542,
-          "expectancy": 0.012439356,
+          "benchmark_return": 0.1983227444,
+          "cagr": 0.0218515002,
+          "expectancy": 0.0124393375,
           "exposure": 0.3608465608,
-          "max_drawdown": 0.2798660722,
-          "net_return": 0.0863840271,
-          "profit_factor": 1.382934543,
+          "max_drawdown": 0.2798661905,
+          "net_return": 0.0863838569,
+          "profit_factor": 1.3829338786,
           "sessions": 945,
-          "sharpe": 0.2376255626,
-          "sortino": 0.1913285135,
+          "sharpe": 0.2376252654,
+          "sortino": 0.1913995829,
           "trades": 10,
           "turnover": 0.0211640212,
           "win_rate": 0.5,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.0157752877,
-          "expectancy": -0.001455548,
-          "exposure": 0.4793650794,
-          "max_drawdown": 0.3459790619,
-          "net_return": -0.1150302778,
-          "profit_factor": 0.9413955788,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.0059703245,
+          "expectancy": 0.0004801396,
+          "exposure": 0.4761904762,
+          "max_drawdown": 0.3315905528,
+          "net_return": -0.0450400889,
+          "profit_factor": 1.0204311948,
           "sessions": 1890,
-          "sharpe": -0.0042485522,
-          "sortino": -0.004703817,
-          "trades": 38,
-          "turnover": 0.0396825397,
-          "win_rate": 0.3421052632,
-          "years": 7.6851
+          "sharpe": 0.0514964917,
+          "sortino": 0.0575697776,
+          "trades": 37,
+          "turnover": 0.0386243386,
+          "win_rate": 0.3513513514,
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": 0.0731076587,
-          "expectancy": 0.022154597,
-          "exposure": 0.3703703704,
-          "max_drawdown": 0.2699895052,
-          "net_return": 0.3087846642,
-          "profit_factor": 1.7989585236,
+          "benchmark_return": 0.7741324308,
+          "cagr": 0.0680788409,
+          "expectancy": 0.0210521788,
+          "exposure": 0.3650793651,
+          "max_drawdown": 0.2699893611,
+          "net_return": 0.2846203907,
+          "profit_factor": 1.7301728661,
           "sessions": 945,
-          "sharpe": 0.5034151818,
-          "sortino": 0.5331458443,
+          "sharpe": 0.4775849551,
+          "sortino": 0.5024939339,
           "trades": 16,
           "turnover": 0.0338624339,
           "win_rate": 0.375,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 1.0,
@@ -76,7 +75,7 @@
         "double_cost_validation": true,
         "neighbor_validation": true,
         "training_activity": true,
-        "training_net": false,
+        "training_net": true,
         "validation_activity": true,
         "validation_drawdown": false,
         "validation_net": true,
@@ -85,16 +84,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": 0.0863840271,
-          "validation_return": 0.3087846642
+          "holdout_return": 0.0863838569,
+          "validation_return": 0.2846203907
         },
         "30": {
-          "holdout_return": 0.0542051991,
-          "validation_return": 0.2473118514
+          "holdout_return": 0.054205034,
+          "validation_return": 0.224282559
         },
         "60": {
-          "holdout_return": -0.0074562124,
-          "validation_return": 0.1326462294
+          "holdout_return": -0.0074563679,
+          "validation_return": 0.1117340244
         }
       }
     },
@@ -112,57 +111,56 @@
       },
       "eligible": false,
       "failed_preholdout_gates": [
-        "training_net",
         "validation_drawdown"
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": 0.0617893391,
-          "expectancy": 0.0406133851,
-          "exposure": 0.328042328,
-          "max_drawdown": 0.1118318146,
-          "net_return": 0.2583597082,
-          "profit_factor": 7.8906906684,
+          "benchmark_return": 0.1983227444,
+          "cagr": 0.0490556479,
+          "expectancy": 0.0331100197,
+          "exposure": 0.3312169312,
+          "max_drawdown": 0.1118318913,
+          "net_return": 0.2014911222,
+          "profit_factor": 3.4714022043,
           "sessions": 945,
-          "sharpe": 0.5741045115,
-          "sortino": 0.4677867087,
+          "sharpe": 0.4663912189,
+          "sortino": 0.3781009718,
           "trades": 6,
-          "turnover": 0.0116402116,
+          "turnover": 0.0126984127,
           "win_rate": 0.6666666667,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.0084933606,
-          "expectancy": -0.0010313955,
-          "exposure": 0.3502645503,
-          "max_drawdown": 0.2598704631,
-          "net_return": -0.0634491852,
-          "profit_factor": 0.9667257648,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0067215171,
+          "expectancy": 0.0053958009,
+          "exposure": 0.3465608466,
+          "max_drawdown": 0.2349898069,
+          "net_return": 0.0529085507,
+          "profit_factor": 1.205450317,
           "sessions": 1890,
-          "sharpe": 0.0174102519,
-          "sortino": 0.0171975941,
-          "trades": 18,
-          "turnover": 0.0185185185,
-          "win_rate": 0.4444444444,
-          "years": 7.6851
+          "sharpe": 0.1206325003,
+          "sortino": 0.1187453844,
+          "trades": 17,
+          "turnover": 0.0174603175,
+          "win_rate": 0.4705882353,
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": 0.0141606562,
-          "expectancy": 0.0157411348,
-          "exposure": 0.3650793651,
-          "max_drawdown": 0.3617717295,
-          "net_return": 0.0550914763,
-          "profit_factor": 1.3099225046,
+          "benchmark_return": 0.7741324308,
+          "cagr": 0.0092438768,
+          "expectancy": 0.0137812904,
+          "exposure": 0.3597883598,
+          "max_drawdown": 0.3617716954,
+          "net_return": 0.0356112413,
+          "profit_factor": 1.2612547114,
           "sessions": 945,
-          "sharpe": 0.1688288175,
-          "sortino": 0.1769094192,
+          "sharpe": 0.1389949876,
+          "sortino": 0.1446103879,
           "trades": 9,
           "turnover": 0.019047619,
           "win_rate": 0.3333333333,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.5,
@@ -175,7 +173,7 @@
         "double_cost_validation": true,
         "neighbor_validation": true,
         "training_activity": true,
-        "training_net": false,
+        "training_net": true,
         "validation_activity": true,
         "validation_drawdown": false,
         "validation_net": true,
@@ -184,16 +182,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": 0.2583597082,
-          "validation_return": 0.0550914763
+          "holdout_return": 0.2014911222,
+          "validation_return": 0.0356112413
         },
         "30": {
-          "holdout_return": 0.2358616996,
-          "validation_return": 0.026922616
+          "holdout_return": 0.1800098578,
+          "validation_return": 0.0079624647
         },
         "60": {
-          "holdout_return": 0.1919679725,
-          "validation_return": -0.0272980467
+          "holdout_return": 0.1380998038,
+          "validation_return": -0.0452571177
         }
       }
     },
@@ -218,52 +216,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0214121187,
-          "expectancy": -0.0125359426,
-          "exposure": 0.3481481481,
-          "max_drawdown": 0.2086796186,
-          "net_return": -0.0796156099,
-          "profit_factor": 0.5408147714,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0323370717,
+          "expectancy": -0.0193524372,
+          "exposure": 0.3534391534,
+          "max_drawdown": 0.2420096494,
+          "net_return": -0.118381662,
+          "profit_factor": 0.4327612443,
           "sessions": 945,
-          "sharpe": -0.1304951707,
-          "sortino": -0.1191511135,
+          "sharpe": -0.224151187,
+          "sortino": -0.2027868524,
           "trades": 6,
           "turnover": 0.0116402116,
           "win_rate": 0.5,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0869304736,
-          "expectancy": 0.1426141267,
-          "exposure": 0.5068783069,
-          "max_drawdown": 0.3157539259,
-          "net_return": 0.8976490234,
-          "profit_factor": 5.4425217952,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0866494639,
+          "expectancy": 0.1424542894,
+          "exposure": 0.5095238095,
+          "max_drawdown": 0.3157537574,
+          "net_return": 0.8956061927,
+          "profit_factor": 5.4375510169,
           "sessions": 1890,
-          "sharpe": 0.5732197435,
-          "sortino": 0.6663582106,
+          "sharpe": 0.5707227911,
+          "sortino": 0.6642615249,
           "trades": 7,
           "turnover": 0.0068783069,
           "win_rate": 0.5714285714,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.0306492646,
-          "expectancy": -0.0113971967,
-          "exposure": 0.4412698413,
-          "max_drawdown": 0.3427787724,
-          "net_return": -0.111943349,
-          "profit_factor": 0.774171219,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.0354744104,
+          "expectancy": -0.0138370798,
+          "exposure": 0.435978836,
+          "max_drawdown": 0.3427787807,
+          "net_return": -0.1283398887,
+          "profit_factor": 0.7384699635,
           "sessions": 945,
-          "sharpe": -0.0899674112,
-          "sortino": -0.1007683527,
+          "sharpe": -0.1208443449,
+          "sortino": -0.1344917502,
           "trades": 7,
           "turnover": 0.0148148148,
           "win_rate": 0.4285714286,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 1.0,
@@ -284,16 +282,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.0796156099,
-          "validation_return": -0.111943349
+          "holdout_return": -0.118381662,
+          "validation_return": -0.1283398887
         },
         "30": {
-          "holdout_return": -0.0960710127,
-          "validation_return": -0.1304392695
+          "holdout_return": -0.1341439729,
+          "validation_return": -0.1464943118
         },
         "60": {
-          "holdout_return": -0.1281755858,
-          "validation_return": -0.1663628045
+          "holdout_return": -0.1648963202,
+          "validation_return": -0.1817545763
         }
       }
     },
@@ -313,52 +311,52 @@
       "failed_preholdout_gates": [],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0187380681,
-          "expectancy": -0.0114749075,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0187380686,
+          "expectancy": -0.0114749066,
           "exposure": 0.0740740741,
-          "max_drawdown": 0.0806869291,
-          "net_return": -0.0699382387,
-          "profit_factor": 0.3867338603,
+          "max_drawdown": 0.0806869308,
+          "net_return": -0.0699382405,
+          "profit_factor": 0.3867349257,
           "sessions": 945,
-          "sharpe": -0.3683314635,
-          "sortino": -0.1687869464,
+          "sharpe": -0.3683319896,
+          "sortino": -0.1687869248,
           "trades": 6,
           "turnover": 0.0126984127,
           "win_rate": 0.3333333333,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.0044381837,
-          "expectancy": -0.0016020998,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.004431882,
+          "expectancy": -0.0016021021,
           "exposure": 0.0751322751,
-          "max_drawdown": 0.2040012774,
-          "net_return": -0.0336063365,
-          "profit_factor": 0.8905213749,
+          "max_drawdown": 0.2040010707,
+          "net_return": -0.0336063348,
+          "profit_factor": 0.8905209977,
           "sessions": 1890,
-          "sharpe": -0.0246629492,
-          "sortino": -0.0107391189,
+          "sharpe": -0.024662951,
+          "sortino": -0.0107391164,
           "trades": 16,
           "turnover": 0.0169312169,
           "win_rate": 0.5,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": 0.0545210465,
-          "expectancy": 0.0173068438,
+          "benchmark_return": 0.7741324308,
+          "cagr": 0.0546823033,
+          "expectancy": 0.0173068525,
           "exposure": 0.1248677249,
-          "max_drawdown": 0.1412279878,
-          "net_return": 0.2244152296,
-          "profit_factor": 6.8000077241,
+          "max_drawdown": 0.1412277049,
+          "net_return": 0.2244153707,
+          "profit_factor": 6.8000389862,
           "sessions": 945,
-          "sharpe": 0.587140794,
-          "sortino": 0.284406614,
+          "sharpe": 0.5871412383,
+          "sortino": 0.2844068471,
           "trades": 12,
           "turnover": 0.0253968254,
           "win_rate": 0.8333333333,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -379,16 +377,16 @@
       "score": 66.72,
       "stress": {
         "15": {
-          "holdout_return": -0.0699382387,
-          "validation_return": 0.2244152296
+          "holdout_return": -0.0699382405,
+          "validation_return": 0.2244153707
         },
         "30": {
-          "holdout_return": -0.0865666617,
-          "validation_return": 0.1810243758
+          "holdout_return": -0.0865666634,
+          "validation_return": 0.1810245119
         },
         "60": {
-          "holdout_return": -0.119008798,
-          "validation_return": 0.0986219895
+          "holdout_return": -0.1190087996,
+          "validation_return": 0.0986221161
         }
       }
     },
@@ -410,52 +408,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0047218715,
-          "expectancy": -0.0041792352,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0047218486,
+          "expectancy": -0.0041792125,
           "exposure": 0.0486772487,
-          "max_drawdown": 0.0515184376,
-          "net_return": -0.0179781856,
-          "profit_factor": 0.6692699679,
+          "max_drawdown": 0.0515183573,
+          "net_return": -0.0179780991,
+          "profit_factor": 0.6692717512,
           "sessions": 945,
-          "sharpe": -0.0883634672,
-          "sortino": -0.0349946957,
+          "sharpe": -0.0883631393,
+          "sortino": -0.0349945225,
           "trades": 4,
           "turnover": 0.0084656085,
           "win_rate": 0.25,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.0056758507,
-          "expectancy": -0.0142104041,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.0056678699,
+          "expectancy": -0.0142105897,
           "exposure": 0.0248677249,
-          "max_drawdown": 0.1142808565,
-          "net_return": -0.0428010383,
-          "profit_factor": 0.189158692,
+          "max_drawdown": 0.1142809022,
+          "net_return": -0.0428015784,
+          "profit_factor": 0.1891523644,
           "sessions": 1890,
-          "sharpe": -0.096804949,
-          "sortino": -0.02452266,
+          "sharpe": -0.0968066057,
+          "sortino": -0.0245230806,
           "trades": 3,
           "turnover": 0.0031746032,
           "win_rate": 0.3333333333,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": 0.0489727873,
-          "expectancy": 0.0208057068,
+          "benchmark_return": 0.7741324308,
+          "cagr": 0.0491173194,
+          "expectancy": 0.0208057454,
           "exposure": 0.0994708995,
-          "max_drawdown": 0.1021910121,
-          "net_return": 0.2000273159,
+          "max_drawdown": 0.1021907143,
+          "net_return": 0.2000277228,
           "profit_factor": 9.99,
           "sessions": 945,
-          "sharpe": 0.5727908656,
-          "sortino": 0.2468565321,
+          "sharpe": 0.5727920385,
+          "sortino": 0.2468570516,
           "trades": 9,
           "turnover": 0.019047619,
           "win_rate": 0.8888888889,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -477,16 +475,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.0179781856,
-          "validation_return": 0.2000273159
+          "holdout_return": -0.0179780991,
+          "validation_return": 0.2000277228
         },
         "30": {
-          "holdout_return": -0.029718283,
-          "validation_return": 0.1679889546
+          "holdout_return": -0.0297181975,
+          "validation_return": 0.1679893506
         },
         "60": {
-          "holdout_return": -0.0528306049,
-          "validation_return": 0.1063201063
+          "holdout_return": -0.0528305214,
+          "validation_return": 0.1063204813
         }
       }
     },
@@ -508,52 +506,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0138150629,
-          "expectancy": -0.0119576995,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.013815085,
+          "expectancy": -0.011957722,
           "exposure": 0.0571428571,
-          "max_drawdown": 0.0712965448,
-          "net_return": -0.0519254987,
-          "profit_factor": 0.6110814889,
+          "max_drawdown": 0.0712964663,
+          "net_return": -0.05192558,
+          "profit_factor": 0.6110807571,
           "sessions": 945,
-          "sharpe": -0.3140594281,
-          "sortino": -0.1102576849,
+          "sharpe": -0.31406066,
+          "sortino": -0.1102576474,
           "trades": 4,
           "turnover": 0.0084656085,
           "win_rate": 0.5,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.0185944828,
-          "expectancy": -0.0150842312,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.0185682801,
+          "expectancy": -0.0150842438,
           "exposure": 0.0497354497,
-          "max_drawdown": 0.2368959752,
-          "net_return": -0.1343257777,
-          "profit_factor": 0.3828926016,
+          "max_drawdown": 0.2368957248,
+          "net_return": -0.1343258432,
+          "profit_factor": 0.3828918721,
           "sessions": 1890,
-          "sharpe": -0.2616820619,
-          "sortino": -0.0934150976,
+          "sharpe": -0.2616823244,
+          "sortino": -0.0934151561,
           "trades": 9,
           "turnover": 0.0095238095,
           "win_rate": 0.3333333333,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": 0.0256611922,
-          "expectancy": 0.0113854926,
+          "benchmark_return": 0.7741324308,
+          "cagr": 0.0257361087,
+          "expectancy": 0.0113855237,
           "exposure": 0.128042328,
-          "max_drawdown": 0.1367346711,
-          "net_return": 0.1014557417,
-          "profit_factor": 2.0825094033,
+          "max_drawdown": 0.1367344108,
+          "net_return": 0.1014560491,
+          "profit_factor": 2.0825143279,
           "sessions": 945,
-          "sharpe": 0.2911358917,
-          "sortino": 0.1432279743,
+          "sharpe": 0.2911367038,
+          "sortino": 0.1432282753,
           "trades": 9,
           "turnover": 0.019047619,
           "win_rate": 0.6666666667,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -574,16 +572,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.0519254987,
-          "validation_return": 0.1014557417
+          "holdout_return": -0.05192558,
+          "validation_return": 0.1014560491
         },
         "30": {
-          "holdout_return": -0.063259755,
-          "validation_return": 0.0720490469
+          "holdout_return": -0.0632598354,
+          "validation_return": 0.0720493461
         },
         "60": {
-          "holdout_return": -0.0855731117,
-          "validation_return": 0.0154457461
+          "holdout_return": -0.0855731901,
+          "validation_return": 0.0154460295
         }
       }
     },
@@ -609,52 +607,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0758430028,
-          "expectancy": -0.0037604747,
-          "exposure": 0.3767195767,
-          "max_drawdown": 0.3768746357,
-          "net_return": -0.2608990034,
-          "profit_factor": 0.6031808371,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0869262798,
+          "expectancy": -0.0043771986,
+          "exposure": 0.3798941799,
+          "max_drawdown": 0.405035532,
+          "net_return": -0.2943014119,
+          "profit_factor": 0.5663250023,
           "sessions": 945,
-          "sharpe": -0.5987689182,
-          "sortino": -0.5549999701,
+          "sharpe": -0.6906723824,
+          "sortino": -0.6369684238,
           "trades": 73,
-          "turnover": 0.1534391534,
+          "turnover": 0.1544973545,
           "win_rate": 0.2602739726,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0003687878,
-          "expectancy": 0.0008211023,
-          "exposure": 0.4835978836,
-          "max_drawdown": 0.4431982312,
-          "net_return": 0.0028376847,
-          "profit_factor": 1.0787853016,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.0030235421,
+          "expectancy": 0.0006696415,
+          "exposure": 0.4857142857,
+          "max_drawdown": 0.4431975538,
+          "net_return": -0.023035269,
+          "profit_factor": 1.0637633844,
           "sessions": 1890,
-          "sharpe": 0.0894265808,
-          "sortino": 0.1088087686,
-          "trades": 175,
-          "turnover": 0.1846560847,
-          "win_rate": 0.3771428571,
-          "years": 7.6851
+          "sharpe": 0.0697753865,
+          "sortino": 0.0848227749,
+          "trades": 176,
+          "turnover": 0.1857142857,
+          "win_rate": 0.375,
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.0480817599,
-          "expectancy": -0.0008029558,
-          "exposure": 0.4941798942,
-          "max_drawdown": 0.3686782903,
-          "net_return": -0.1713277795,
-          "profit_factor": 0.933917682,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.0417282822,
+          "expectancy": -0.0005559096,
+          "exposure": 0.491005291,
+          "max_drawdown": 0.368677688,
+          "net_return": -0.1496382182,
+          "profit_factor": 0.9541999715,
           "sessions": 945,
-          "sharpe": -0.1713350422,
-          "sortino": -0.203997518,
-          "trades": 99,
-          "turnover": 0.2095238095,
-          "win_rate": 0.3535353535,
-          "years": 3.8138
+          "sharpe": -0.1359510951,
+          "sortino": -0.1618592513,
+          "trades": 97,
+          "turnover": 0.2052910053,
+          "win_rate": 0.3608247423,
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -675,16 +673,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.2608990034,
-          "validation_return": -0.1713277795
+          "holdout_return": -0.2943014119,
+          "validation_return": -0.1496382182
         },
         "30": {
-          "holdout_return": -0.4065572928,
-          "validation_return": -0.3846723609
+          "holdout_return": -0.4333769234,
+          "validation_return": -0.3647582703
         },
         "60": {
-          "holdout_return": -0.6177937314,
-          "validation_return": -0.6611798831
+          "holdout_return": -0.6350668916,
+          "validation_return": -0.6459725962
         }
       }
     },
@@ -711,52 +709,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0357779217,
-          "expectancy": -0.0012026242,
-          "exposure": 0.4296296296,
-          "max_drawdown": 0.2674728895,
-          "net_return": -0.130337275,
-          "profit_factor": 0.8321611676,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0473413214,
+          "expectancy": -0.0016902065,
+          "exposure": 0.4328042328,
+          "max_drawdown": 0.3005773883,
+          "net_return": -0.1696389559,
+          "profit_factor": 0.77914265,
           "sessions": 945,
-          "sharpe": -0.2207523378,
-          "sortino": -0.23204507,
+          "sharpe": -0.3110348496,
+          "sortino": -0.3245364534,
           "trades": 90,
-          "turnover": 0.1894179894,
+          "turnover": 0.1904761905,
           "win_rate": 0.3444444444,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.0119278944,
-          "expectancy": 8.6357e-05,
-          "exposure": 0.5973544974,
-          "max_drawdown": 0.6104646855,
-          "net_return": -0.0880943161,
-          "profit_factor": 1.0091496836,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.0120492196,
+          "expectancy": 7.92847e-05,
+          "exposure": 0.6,
+          "max_drawdown": 0.6104642,
+          "net_return": -0.08907543,
+          "profit_factor": 1.0084003631,
           "sessions": 1890,
-          "sharpe": 0.0315897785,
-          "sortino": 0.0405365619,
+          "sharpe": 0.0314181946,
+          "sortino": 0.0403674456,
           "trades": 180,
           "turnover": 0.1899470899,
           "win_rate": 0.4055555556,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.1274638073,
-          "expectancy": -0.0030455276,
-          "exposure": 0.6105820106,
-          "max_drawdown": 0.5521208589,
-          "net_return": -0.40549108,
-          "profit_factor": 0.7294179576,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.1320694876,
+          "expectancy": -0.0031718002,
+          "exposure": 0.6052910053,
+          "max_drawdown": 0.5521200959,
+          "net_return": -0.4164662299,
+          "profit_factor": 0.7213257483,
           "sessions": 945,
-          "sharpe": -0.5468477864,
-          "sortino": -0.7145739096,
+          "sharpe": -0.5755707876,
+          "sortino": -0.7484477213,
           "trades": 134,
           "turnover": 0.2835978836,
           "win_rate": 0.3731343284,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -778,16 +776,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.130337275,
-          "validation_return": -0.40549108
+          "holdout_return": -0.1696389559,
+          "validation_return": -0.4164662299
         },
         "30": {
-          "holdout_return": -0.3365214377,
-          "validation_return": -0.6026453906
+          "holdout_return": -0.3665052717,
+          "validation_return": -0.6099809011
         },
         "60": {
-          "holdout_return": -0.6143018193,
-          "validation_return": -0.8228150435
+          "holdout_return": -0.6317322396,
+          "validation_return": -0.8260860314
         }
       }
     },
@@ -814,52 +812,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0420900129,
-          "expectancy": -0.0034059321,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0420901146,
+          "expectancy": -0.0034059419,
           "exposure": 0.4095238095,
-          "max_drawdown": 0.259466226,
-          "net_return": -0.1519572496,
-          "profit_factor": 0.6548376322,
+          "max_drawdown": 0.2594662959,
+          "net_return": -0.1519575947,
+          "profit_factor": 0.6548369423,
           "sessions": 945,
-          "sharpe": -0.2798139188,
-          "sortino": -0.263562822,
+          "sharpe": -0.2798149796,
+          "sortino": -0.2635637596,
           "trades": 43,
           "turnover": 0.091005291,
           "win_rate": 0.2790697674,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": -0.032600859,
-          "expectancy": 0.0001724613,
-          "exposure": 0.5925925926,
-          "max_drawdown": 0.6127984979,
-          "net_return": -0.2248644302,
-          "profit_factor": 1.0158504735,
+          "benchmark_return": 2.7566990955,
+          "cagr": -0.0340145019,
+          "expectancy": 0.000107002,
+          "exposure": 0.5931216931,
+          "max_drawdown": 0.6127981022,
+          "net_return": -0.233817361,
+          "profit_factor": 1.0097818574,
           "sessions": 1890,
-          "sharpe": -0.0781390013,
-          "sortino": -0.1017859661,
+          "sharpe": -0.0852098447,
+          "sortino": -0.1109525749,
           "trades": 176,
           "turnover": 0.1857142857,
           "win_rate": 0.3693181818,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.109275779,
-          "expectancy": -0.0024166919,
-          "exposure": 0.6645502646,
-          "max_drawdown": 0.4432438544,
-          "net_return": -0.356824432,
-          "profit_factor": 0.7950542692,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.1139250163,
+          "expectancy": -0.0025439205,
+          "exposure": 0.6592592593,
+          "max_drawdown": 0.4432435486,
+          "net_return": -0.3686985343,
+          "profit_factor": 0.7865678018,
           "sessions": 945,
-          "sharpe": -0.4054736844,
-          "sortino": -0.5469144365,
+          "sharpe": -0.4312710414,
+          "sortino": -0.5791510023,
           "trades": 133,
           "turnover": 0.2814814815,
           "win_rate": 0.3609022556,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -880,16 +878,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.1519572496,
-          "validation_return": -0.356824432
+          "holdout_return": -0.1519575947,
+          "validation_return": -0.3686985343
         },
         "30": {
-          "holdout_return": -0.2548093298,
-          "validation_return": -0.5688233434
+          "holdout_return": -0.254809633,
+          "validation_return": -0.5767835894
         },
         "60": {
-          "holdout_return": -0.4249404075,
-          "validation_return": -0.8065710923
+          "holdout_return": -0.4249406415,
+          "validation_return": -0.8101421151
         }
       }
     },
@@ -914,55 +912,55 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": 0.0202886183,
-          "expectancy": 0.0125779412,
-          "exposure": 0.4645502646,
-          "max_drawdown": 0.1731996906,
-          "net_return": 0.0800288142,
-          "profit_factor": 1.5595043355,
+          "benchmark_return": 0.1983227444,
+          "cagr": 0.0088980151,
+          "expectancy": 0.0074617849,
+          "exposure": 0.4698412698,
+          "max_drawdown": 0.2080241201,
+          "net_return": 0.0345382263,
+          "profit_factor": 1.2703874917,
           "sessions": 945,
-          "sharpe": 0.220431068,
-          "sortino": 0.2366417379,
+          "sharpe": 0.1344322779,
+          "sortino": 0.1430783265,
           "trades": 8,
           "turnover": 0.0158730159,
           "win_rate": 0.375,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0679780548,
-          "expectancy": 0.0464910506,
-          "exposure": 0.6005291005,
-          "max_drawdown": 0.2590518995,
-          "net_return": 0.6576990918,
-          "profit_factor": 2.8127482361,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0677284737,
+          "expectancy": 0.0464083727,
+          "exposure": 0.6031746032,
+          "max_drawdown": 0.2590519549,
+          "net_return": 0.6559122167,
+          "profit_factor": 2.8095217836,
           "sessions": 1890,
-          "sharpe": 0.4389788543,
-          "sortino": 0.5245211087,
+          "sharpe": 0.4374548564,
+          "sortino": 0.5235864553,
           "trades": 14,
           "turnover": 0.0142857143,
           "win_rate": 0.4285714286,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.0010487977,
-          "expectancy": 0.00958026,
-          "exposure": 0.6063492063,
-          "max_drawdown": 0.3604909178,
-          "net_return": -0.0039940337,
-          "profit_factor": 1.1775442437,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.0059349806,
+          "expectancy": 0.0074280975,
+          "exposure": 0.6010582011,
+          "max_drawdown": 0.3604908067,
+          "net_return": -0.0223829306,
+          "profit_factor": 1.1323797727,
           "sessions": 945,
-          "sharpe": 0.1022116058,
-          "sortino": 0.1304677702,
+          "sharpe": 0.078156717,
+          "sortino": 0.0992718124,
           "trades": 8,
           "turnover": 0.0169312169,
           "win_rate": 0.375,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
-      "neighbor_holdout_ratio": 1.0,
+      "neighbor_holdout_ratio": 0.0,
       "neighbor_ids": [
         "sma-30-150"
       ],
@@ -980,16 +978,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": 0.0800288142,
-          "validation_return": -0.0039940337
+          "holdout_return": 0.0345382263,
+          "validation_return": -0.0223829306
         },
         "30": {
-          "holdout_return": 0.0543596273,
-          "validation_return": -0.0276662385
+          "holdout_return": 0.0099502202,
+          "validation_return": -0.0456180841
         },
         "60": {
-          "holdout_return": 0.004727722,
-          "validation_return": -0.0734369375
+          "holdout_return": -0.0375911997,
+          "validation_return": -0.0905437354
         }
       }
     },
@@ -1015,52 +1013,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": 0.0107075917,
-          "expectancy": 0.0110674352,
-          "exposure": 0.5227513228,
-          "max_drawdown": 0.1750179556,
-          "net_return": 0.0416686814,
-          "profit_factor": 2.2021029011,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.000575976,
+          "expectancy": 0.0007530756,
+          "exposure": 0.528042328,
+          "max_drawdown": 0.1893112621,
+          "net_return": -0.0022059103,
+          "profit_factor": 1.0385774876,
           "sessions": 945,
-          "sharpe": 0.1476107407,
-          "sortino": 0.1561844016,
+          "sharpe": 0.0696796253,
+          "sortino": 0.0734351403,
           "trades": 4,
           "turnover": 0.0074074074,
           "win_rate": 0.5,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0806315636,
-          "expectancy": 0.105827317,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0872146308,
+          "expectancy": 0.1107779011,
           "exposure": 0.6698412698,
-          "max_drawdown": 0.2539183686,
-          "net_return": 0.8147536741,
-          "profit_factor": 4.8507178399,
+          "max_drawdown": 0.2539186701,
+          "net_return": 0.9032070453,
+          "profit_factor": 5.9446902811,
           "sessions": 1890,
-          "sharpe": 0.4890883443,
-          "sortino": 0.619617288,
+          "sharpe": 0.5204968291,
+          "sortino": 0.6631904223,
           "trades": 9,
           "turnover": 0.008994709,
           "win_rate": 0.4444444444,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.1184921004,
-          "expectancy": -0.0473499549,
-          "exposure": 0.6994708995,
-          "max_drawdown": 0.4150508112,
-          "net_return": -0.3818380317,
-          "profit_factor": 0.4694817211,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.1231199517,
+          "expectancy": -0.0493614532,
+          "exposure": 0.6941798942,
+          "max_drawdown": 0.4150508781,
+          "net_return": -0.3932515374,
+          "profit_factor": 0.459133926,
           "sessions": 945,
-          "sharpe": -0.41911758,
-          "sortino": -0.5002612674,
+          "sharpe": -0.4436573509,
+          "sortino": -0.5267532998,
           "trades": 8,
           "turnover": 0.0169312169,
           "win_rate": 0.25,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 1.0,
@@ -1082,16 +1080,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": 0.0416686814,
-          "validation_return": -0.3818380317
+          "holdout_return": -0.0022059103,
+          "validation_return": -0.3932515374
         },
         "30": {
-          "holdout_return": 0.0292155041,
-          "validation_return": -0.3965299685
+          "holdout_return": -0.0141345657,
+          "validation_return": -0.4076722079
         },
         "60": {
-          "holdout_return": 0.0046993666,
-          "validation_return": -0.4249371331
+          "holdout_return": -0.037618095,
+          "validation_return": -0.4355548735
         }
       }
     },
@@ -1117,55 +1115,55 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": 0.0429646488,
-          "expectancy": 0.0866805066,
+          "benchmark_return": 0.1983227444,
+          "cagr": 0.0429646195,
+          "expectancy": 0.086680444,
           "exposure": 0.5502645503,
-          "max_drawdown": 0.2053949909,
-          "net_return": 0.1749710586,
+          "max_drawdown": 0.2053949296,
+          "net_return": 0.1749709321,
           "profit_factor": 9.99,
           "sessions": 945,
-          "sharpe": 0.3646876098,
-          "sortino": 0.3857643289,
+          "sharpe": 0.3646875248,
+          "sortino": 0.3857640968,
           "trades": 2,
           "turnover": 0.0042328042,
           "win_rate": 1.0,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.1217344647,
-          "expectancy": 0.3378825486,
-          "exposure": 0.7259259259,
-          "max_drawdown": 0.3278756228,
-          "net_return": 1.4177560575,
-          "profit_factor": 9.654629721,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.1213941476,
+          "expectancy": 0.3372714126,
+          "exposure": 0.7285714286,
+          "max_drawdown": 0.3278755135,
+          "net_return": 1.4151531056,
+          "profit_factor": 9.6389877949,
           "sessions": 1890,
-          "sharpe": 0.6630045439,
-          "sortino": 0.8683209796,
+          "sharpe": 0.6609942952,
+          "sortino": 0.8668323402,
           "trades": 5,
           "turnover": 0.0047619048,
           "win_rate": 0.6,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.0506308922,
-          "expectancy": -0.0148755678,
-          "exposure": 0.8243386243,
-          "max_drawdown": 0.4575706367,
-          "net_return": -0.1797591804,
-          "profit_factor": 0.8576950266,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.0569095802,
+          "expectancy": -0.0193051369,
+          "exposure": 0.819047619,
+          "max_drawdown": 0.4575707315,
+          "net_return": -0.1997429415,
+          "profit_factor": 0.8228278059,
           "sessions": 945,
-          "sharpe": -0.0410775221,
-          "sortino": -0.0508983441,
+          "sharpe": -0.0653710323,
+          "sortino": -0.0807203955,
           "trades": 5,
-          "turnover": 0.0095238095,
+          "turnover": 0.0105820106,
           "win_rate": 0.4,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
-      "neighbor_holdout_ratio": 1.0,
+      "neighbor_holdout_ratio": 0.0,
       "neighbor_ids": [
         "sma-30-150"
       ],
@@ -1183,16 +1181,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": 0.1749710586,
-          "validation_return": -0.1797591804
+          "holdout_return": 0.1749709321,
+          "validation_return": -0.1997429415
         },
         "30": {
-          "holdout_return": 0.1679265355,
-          "validation_return": -0.1919983096
+          "holdout_return": 0.1679264098,
+          "validation_return": -0.2116838852
         },
         "60": {
-          "holdout_return": 0.1539325661,
-          "validation_return": -0.215984714
+          "holdout_return": 0.153932442,
+          "validation_return": -0.2350859021
         }
       }
     },
@@ -1218,52 +1216,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0705086937,
-          "expectancy": -0.0057500409,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0705087201,
+          "expectancy": -0.0057500436,
           "exposure": 0.291005291,
-          "max_drawdown": 0.2833534715,
-          "net_return": -0.244412716,
-          "profit_factor": 0.5622918023,
+          "max_drawdown": 0.2833536249,
+          "net_return": -0.2444127983,
+          "profit_factor": 0.5622914298,
           "sessions": 945,
-          "sharpe": -0.6567285489,
-          "sortino": -0.4871086696,
+          "sharpe": -0.6567294838,
+          "sortino": -0.48710916,
           "trades": 46,
           "turnover": 0.0973544974,
           "win_rate": 0.3260869565,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0228135475,
-          "expectancy": 0.0027624226,
-          "exposure": 0.3544973545,
-          "max_drawdown": 0.2590627314,
-          "net_return": 0.1892887948,
-          "profit_factor": 1.193786782,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0209441606,
+          "expectancy": 0.0026006886,
+          "exposure": 0.355026455,
+          "max_drawdown": 0.2590619381,
+          "net_return": 0.1729518874,
+          "profit_factor": 1.1825062578,
           "sessions": 1890,
-          "sharpe": 0.2293451088,
-          "sortino": 0.2378455935,
-          "trades": 101,
-          "turnover": 0.1068783069,
-          "win_rate": 0.3267326733,
-          "years": 7.6851
+          "sharpe": 0.2169055693,
+          "sortino": 0.2253115316,
+          "trades": 102,
+          "turnover": 0.1074074074,
+          "win_rate": 0.3235294118,
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.0364818593,
-          "expectancy": -0.0016729442,
-          "exposure": 0.4380952381,
-          "max_drawdown": 0.2206731057,
-          "net_return": -0.1321504381,
-          "profit_factor": 0.9090855788,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.0335746134,
+          "expectancy": -0.0014783501,
+          "exposure": 0.437037037,
+          "max_drawdown": 0.2206731293,
+          "net_return": -0.1217927549,
+          "profit_factor": 0.9202117035,
           "sessions": 945,
-          "sharpe": -0.1240338569,
-          "sortino": -0.1330537993,
-          "trades": 53,
-          "turnover": 0.1121693122,
-          "win_rate": 0.3396226415,
-          "years": 3.8138
+          "sharpe": -0.1063935712,
+          "sortino": -0.1138858236,
+          "trades": 52,
+          "turnover": 0.1100529101,
+          "win_rate": 0.3461538462,
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -1284,16 +1282,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.244412716,
-          "validation_return": -0.1321504381
+          "holdout_return": -0.2444127983,
+          "validation_return": -0.1217927549
         },
         "30": {
-          "holdout_return": -0.3420137199,
-          "validation_return": -0.2599928879
+          "holdout_return": -0.3420137916,
+          "validation_return": -0.2489060175
         },
         "60": {
-          "holdout_return": -0.501334138,
-          "validation_return": -0.4623423137
+          "holdout_return": -0.5013341924,
+          "validation_return": -0.4509880527
         }
       }
     },
@@ -1319,52 +1317,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": -0.0347802283,
-          "expectancy": -0.0041657988,
+          "benchmark_return": 0.1983227444,
+          "cagr": -0.0347802477,
+          "expectancy": -0.0041658022,
           "exposure": 0.2952380952,
-          "max_drawdown": 0.1946157056,
-          "net_return": -0.1268830936,
-          "profit_factor": 0.7628231588,
+          "max_drawdown": 0.1946158415,
+          "net_return": -0.1268831606,
+          "profit_factor": 0.762822881,
           "sessions": 945,
-          "sharpe": -0.264651501,
-          "sortino": -0.1930185979,
+          "sharpe": -0.26465187,
+          "sortino": -0.1930187543,
           "trades": 27,
           "turnover": 0.0571428571,
           "win_rate": 0.2222222222,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0296587243,
-          "expectancy": 0.0047077735,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0296160022,
+          "expectancy": 0.0047077845,
           "exposure": 0.3687830688,
-          "max_drawdown": 0.3008531245,
-          "net_return": 0.2518431186,
-          "profit_factor": 1.2763734405,
+          "max_drawdown": 0.3008531297,
+          "net_return": 0.2518440596,
+          "profit_factor": 1.2763740815,
           "sessions": 1890,
-          "sharpe": 0.2738593501,
-          "sortino": 0.284460334,
+          "sharpe": 0.2738599969,
+          "sortino": 0.2844608719,
           "trades": 67,
           "turnover": 0.0708994709,
           "win_rate": 0.3582089552,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": -0.0482853907,
-          "expectancy": -0.0038908739,
+          "benchmark_return": 0.7741324308,
+          "cagr": -0.0484212115,
+          "expectancy": -0.0038908955,
           "exposure": 0.4296296296,
-          "max_drawdown": 0.3125007385,
-          "net_return": -0.1720036396,
-          "profit_factor": 0.8439634436,
+          "max_drawdown": 0.3125007223,
+          "net_return": -0.1720042753,
+          "profit_factor": 0.8439627322,
           "sessions": 945,
-          "sharpe": -0.2014148394,
-          "sortino": -0.2023029212,
+          "sharpe": -0.2014160432,
+          "sortino": -0.2023042909,
           "trades": 35,
           "turnover": 0.0740740741,
           "win_rate": 0.3714285714,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.5,
@@ -1386,16 +1384,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": -0.1268830936,
-          "validation_return": -0.1720036396
+          "holdout_return": -0.1268831606,
+          "validation_return": -0.1720042753
         },
         "30": {
-          "holdout_return": -0.1949641714,
-          "validation_return": -0.2547110794
+          "holdout_return": -0.1949642332,
+          "validation_return": -0.2547116515
         },
         "60": {
-          "holdout_return": -0.3158656164,
-          "validation_return": -0.39645384
+          "holdout_return": -0.315865669,
+          "validation_return": -0.3964543033
         }
       }
     },
@@ -1418,52 +1416,52 @@
       ],
       "metrics": {
         "holdout": {
-          "benchmark_return": 0.2646328839,
-          "cagr": 0.0061629795,
-          "expectancy": 0.0026447527,
+          "benchmark_return": 0.1983227444,
+          "cagr": 0.0061630249,
+          "expectancy": 0.0026447618,
           "exposure": 0.2962962963,
-          "max_drawdown": 0.1717146146,
-          "net_return": 0.0238296451,
-          "profit_factor": 1.1514338902,
+          "max_drawdown": 0.1717144825,
+          "net_return": 0.023829822,
+          "profit_factor": 1.1514345339,
           "sessions": 945,
-          "sharpe": 0.1123589229,
-          "sortino": 0.0847604113,
+          "sharpe": 0.1123593218,
+          "sortino": 0.0847606832,
           "trades": 19,
           "turnover": 0.0402116402,
           "win_rate": 0.3157894737,
           "years": 3.833
         },
         "training": {
-          "benchmark_return": 2.4898203181,
-          "cagr": 0.0093020843,
-          "expectancy": 0.0028711756,
+          "benchmark_return": 2.7566990955,
+          "cagr": 0.0092889586,
+          "expectancy": 0.0028712008,
           "exposure": 0.3878306878,
-          "max_drawdown": 0.3462388022,
-          "net_return": 0.0737502648,
-          "profit_factor": 1.1505134852,
+          "max_drawdown": 0.3462383486,
+          "net_return": 0.0737516755,
+          "profit_factor": 1.1505147608,
           "sessions": 1890,
-          "sharpe": 0.1383874883,
-          "sortino": 0.1413854833,
+          "sharpe": 0.1383886297,
+          "sortino": 0.1413865218,
           "trades": 55,
           "turnover": 0.0582010582,
           "win_rate": 0.3636363636,
-          "years": 7.6851
+          "years": 7.6961
         },
         "validation": {
-          "benchmark_return": 0.7657047433,
-          "cagr": 0.0783292627,
-          "expectancy": 0.016719659,
+          "benchmark_return": 0.7741324308,
+          "cagr": 0.0785633731,
+          "expectancy": 0.016719649,
           "exposure": 0.4275132275,
-          "max_drawdown": 0.2015252233,
-          "net_return": 0.3332393118,
-          "profit_factor": 1.6908816982,
+          "max_drawdown": 0.2015256442,
+          "net_return": 0.3332388528,
+          "profit_factor": 1.6908804954,
           "sessions": 945,
-          "sharpe": 0.5236925722,
-          "sortino": 0.570885641,
+          "sharpe": 0.5236920463,
+          "sortino": 0.5708855789,
           "trades": 24,
           "turnover": 0.0507936508,
           "win_rate": 0.4166666667,
-          "years": 3.8138
+          "years": 3.8029
         }
       },
       "neighbor_holdout_ratio": 0.0,
@@ -1484,16 +1482,16 @@
       "score": null,
       "stress": {
         "15": {
-          "holdout_return": 0.0238296451,
-          "validation_return": 0.3332393118
+          "holdout_return": 0.023829822,
+          "validation_return": 0.3332388528
         },
         "30": {
-          "holdout_return": -0.0330209024,
-          "validation_return": 0.2404189369
+          "holdout_return": -0.0330207352,
+          "validation_return": 0.2404185099
         },
         "60": {
-          "holdout_return": -0.1376497816,
-          "validation_return": 0.0733645306
+          "holdout_return": -0.1376496326,
+          "validation_return": 0.0733641611
         }
       }
     }
@@ -1513,28 +1511,28 @@
   "currency": "INR",
   "currency_symbol": "\u20b9",
   "current": {
-    "atr14": 30.1786,
-    "close": 1334.3,
-    "median_notional_turnover20": 21758129523.39,
-    "realized_vol20": 0.157497,
-    "regime": "MIXED / LOW VOL",
-    "session": "2026-12-07",
-    "sma200": 1316.7145,
-    "sma50": 1266.488,
-    "trend": "MIXED",
+    "atr14": 28.2643,
+    "close": 1278.1,
+    "median_notional_turnover20": 22049886702.94,
+    "realized_vol20": 0.196931,
+    "regime": "DOWNTREND / LOW VOL",
+    "session": "2026-12-14",
+    "sma200": 1313.5215,
+    "sma50": 1274.998,
+    "trend": "DOWNTREND",
     "volatility": "LOW VOL"
   },
   "data": {
     "adjustment_policy": "Adjusted daily OHLCV",
     "base_cost_bps_per_side": 15.0,
-    "end": "2026-12-07",
-    "fetched_at": "2026-12-07T06:42:53+00:00",
+    "end": "2026-12-14",
+    "fetched_at": "2026-12-14T06:50:17+00:00",
     "minimum_notional_turnover": 1000000000.0,
     "notional_turnover_currency": "INR",
     "sessions": 3780,
-    "sha256": "62ec0f2bfd8b0c70aa28301efff2db75894283de81e775db363ff9d9fff7cc3a",
+    "sha256": "b6bb993335dc9c55d857d49231ea733a8daac6227597db02571b85f5c28f0264",
     "source": "Yahoo Finance via yfinance",
-    "start": "2011-08-04",
+    "start": "2011-08-11",
     "stress_costs_bps_per_side": [
       15.0,
       30.0,
@@ -1545,7 +1543,7 @@
   "display_ticker": "RELIANCE",
   "engine_version": "0.2.0",
   "exchange": "NSE/BSE",
-  "generated_at": "2026-12-07T06:43:00+00:00",
+  "generated_at": "2026-12-14T06:50:25+00:00",
   "limitations": [
     "Historical adjusted daily data; not an exchange-grade point-in-time feed.",
     "Current-constituent research can retain survivorship bias.",
@@ -1556,1516 +1554,1516 @@
   "market_label": "India",
   "price_history": [
     {
-      "close": 1275.9806,
-      "session": "2024-11-25",
-      "sma200": 1435.0686,
-      "sma50": 1358.2165
+      "close": 1297.9412,
+      "session": "2024-12-02",
+      "sma200": 1431.5592,
+      "sma50": 1340.4008
     },
     {
-      "close": 1282.1276,
-      "session": "2024-11-27",
-      "sma200": 1433.6523,
-      "sma50": 1351.0082
+      "close": 1297.7427,
+      "session": "2024-12-04",
+      "sma200": 1430.2268,
+      "sma50": 1333.9892
     },
     {
-      "close": 1281.1361,
-      "session": "2024-11-29",
-      "sma200": 1432.1943,
-      "sma50": 1343.4604
+      "close": 1300.3204,
+      "session": "2024-12-06",
+      "sma200": 1428.8686,
+      "sma50": 1327.066
     },
     {
-      "close": 1311.97,
-      "session": "2024-12-03",
-      "sma200": 1430.9548,
-      "sma50": 1337.4984
+      "close": 1273.849,
+      "session": "2024-12-10",
+      "sma200": 1427.0742,
+      "sma50": 1318.8985
     },
     {
-      "close": 1310.7306,
-      "session": "2024-12-05",
-      "sma200": 1429.6052,
-      "sma50": 1330.5921
+      "close": 1252.087,
+      "session": "2024-12-12",
+      "sma200": 1425.1728,
+      "sma50": 1309.7446
     },
     {
-      "close": 1284.0609,
-      "session": "2024-12-09",
-      "sma200": 1427.9703,
-      "sma50": 1323.124
+      "close": 1257.4409,
+      "session": "2024-12-16",
+      "sma200": 1423.2513,
+      "sma50": 1303.1882
     },
     {
-      "close": 1267.256,
-      "session": "2024-12-11",
-      "sma200": 1426.1946,
-      "sma50": 1313.9815
+      "close": 1242.5197,
+      "session": "2024-12-18",
+      "sma200": 1420.9374,
+      "sma50": 1298.0585
     },
     {
-      "close": 1261.9518,
-      "session": "2024-12-13",
-      "sma200": 1424.2151,
-      "sma50": 1305.938
+      "close": 1194.9802,
+      "session": "2024-12-20",
+      "sma200": 1418.3242,
+      "sma50": 1291.3921
     },
     {
-      "close": 1234.6378,
-      "session": "2024-12-17",
-      "sma200": 1422.104,
-      "sma50": 1300.3879
+      "close": 1212.2808,
+      "session": "2024-12-24",
+      "sma200": 1416.0364,
+      "sma50": 1285.4811
     },
     {
-      "close": 1219.9148,
-      "session": "2024-12-19",
-      "sma200": 1419.689,
-      "sma50": 1294.7491
+      "close": 1210.5955,
+      "session": "2024-12-27",
+      "sma200": 1413.3011,
+      "sma50": 1279.9499
     },
     {
-      "close": 1211.8347,
-      "session": "2024-12-23",
-      "sma200": 1417.1919,
-      "sma50": 1288.4426
+      "close": 1205.0432,
+      "session": "2024-12-31",
+      "sma200": 1410.4909,
+      "sma50": 1274.3116
+    },
+    {
+      "close": 1231.1677,
+      "session": "2025-01-02",
+      "sma200": 1408.1486,
+      "sma50": 1269.048
+    },
+    {
+      "close": 1207.5714,
+      "session": "2025-01-06",
+      "sma200": 1406.0238,
+      "sma50": 1264.83
+    },
+    {
+      "close": 1254.6648,
+      "session": "2025-01-08",
+      "sma200": 1404.3696,
+      "sma50": 1261.6316
+    },
+    {
+      "close": 1231.2668,
+      "session": "2025-01-10",
+      "sma200": 1402.593,
+      "sma50": 1258.108
+    },
+    {
+      "close": 1228.1438,
+      "session": "2025-01-14",
+      "sma200": 1400.5787,
+      "sma50": 1254.1948
+    },
+    {
+      "close": 1255.6066,
+      "session": "2025-01-16",
+      "sma200": 1398.7537,
+      "sma50": 1251.7727
+    },
+    {
+      "close": 1294.2727,
+      "session": "2025-01-20",
+      "sma200": 1396.965,
+      "sma50": 1251.3196
+    },
+    {
+      "close": 1266.1654,
+      "session": "2025-01-22",
+      "sma200": 1394.9283,
+      "sma50": 1250.5543
+    },
+    {
+      "close": 1235.6293,
+      "session": "2025-01-24",
+      "sma200": 1392.8728,
+      "sma50": 1249.8206
+    },
+    {
+      "close": 1223.8312,
+      "session": "2025-01-28",
+      "sma200": 1390.5312,
+      "sma50": 1248.7122
+    },
+    {
+      "close": 1242.3214,
+      "session": "2025-01-30",
+      "sma200": 1388.3266,
+      "sma50": 1248.4375
+    },
+    {
+      "close": 1253.7725,
+      "session": "2025-02-01",
+      "sma200": 1386.3816,
+      "sma50": 1249.2565
+    },
+    {
+      "close": 1274.196,
+      "session": "2025-02-04",
+      "sma200": 1384.453,
+      "sma50": 1248.2333
+    },
+    {
+      "close": 1270.5774,
+      "session": "2025-02-06",
+      "sma200": 1382.568,
+      "sma50": 1248.149
+    },
+    {
+      "close": 1242.9163,
+      "session": "2025-02-10",
+      "sma200": 1380.6877,
+      "sma50": 1246.5429
     },
     {
       "close": 1206.1339,
-      "session": "2024-12-26",
-      "sma200": 1414.6953,
-      "sma50": 1282.3883
+      "session": "2025-02-12",
+      "sma200": 1378.4507,
+      "sma50": 1242.9569
     },
     {
-      "close": 1200.3339,
-      "session": "2024-12-30",
-      "sma200": 1411.8911,
-      "sma50": 1277.107
+      "close": 1206.8279,
+      "session": "2025-02-14",
+      "sma200": 1376.0278,
+      "sma50": 1238.9862
     },
     {
-      "close": 1210.7936,
-      "session": "2025-01-01",
-      "sma200": 1409.2384,
-      "sma50": 1271.5742
+      "close": 1214.9082,
+      "session": "2025-02-18",
+      "sma200": 1373.8445,
+      "sma50": 1236.4144
     },
     {
-      "close": 1240.4376,
-      "session": "2025-01-03",
-      "sma200": 1407.0615,
-      "sma50": 1267.2198
+      "close": 1222.443,
+      "session": "2025-02-20",
+      "sma200": 1372.1045,
+      "sma50": 1234.8152
     },
     {
-      "close": 1230.2257,
-      "session": "2025-01-07",
-      "sma200": 1405.1029,
-      "sma50": 1262.8679
+      "close": 1204.151,
+      "session": "2025-02-24",
+      "sma200": 1370.3176,
+      "sma50": 1232.863
     },
     {
-      "close": 1244.0068,
-      "session": "2025-01-09",
-      "sma200": 1403.478,
-      "sma50": 1260.0532
+      "close": 1196.7648,
+      "session": "2025-02-27",
+      "sma200": 1368.3867,
+      "sma50": 1231.129
     },
     {
-      "close": 1229.2344,
-      "session": "2025-01-13",
-      "sma200": 1401.6064,
-      "sma50": 1256.0448
+      "close": 1161.2217,
+      "session": "2025-03-03",
+      "sma200": 1366.1291,
+      "sma50": 1229.852
     },
     {
-      "close": 1241.4785,
-      "session": "2025-01-15",
-      "sma200": 1399.5977,
-      "sma50": 1252.4806
+      "close": 1165.5345,
+      "session": "2025-03-05",
+      "sma200": 1363.5818,
+      "sma50": 1227.7195
     },
     {
-      "close": 1291.1992,
-      "session": "2025-01-17",
-      "sma200": 1397.8344,
-      "sma50": 1251.7142
+      "close": 1239.0992,
+      "session": "2025-03-07",
+      "sma200": 1361.4622,
+      "sma50": 1228.1517
     },
     {
-      "close": 1262.7946,
-      "session": "2025-01-21",
-      "sma200": 1395.9436,
-      "sma50": 1250.6861
+      "close": 1236.6206,
+      "session": "2025-03-11",
+      "sma200": 1359.1295,
+      "sma50": 1229.3325
     },
     {
-      "close": 1252.8307,
-      "session": "2025-01-23",
-      "sma200": 1393.9221,
-      "sma50": 1250.3748
+      "close": 1237.2156,
+      "session": "2025-03-13",
+      "sma200": 1357.1089,
+      "sma50": 1230.1634
     },
     {
-      "close": 1218.8242,
-      "session": "2025-01-27",
-      "sma200": 1391.7534,
-      "sma50": 1249.3705
+      "close": 1228.2428,
+      "session": "2025-03-18",
+      "sma200": 1355.2339,
+      "sma50": 1230.3329
     },
     {
-      "close": 1224.9216,
-      "session": "2025-01-29",
-      "sma200": 1389.4248,
-      "sma50": 1248.2115
+      "close": 1258.2836,
+      "session": "2025-03-20",
+      "sma200": 1353.1793,
+      "sma50": 1230.5302
     },
     {
-      "close": 1254.2682,
-      "session": "2025-01-31",
-      "sma200": 1387.3496,
-      "sma50": 1249.2723
+      "close": 1290.9513,
+      "session": "2025-03-24",
+      "sma200": 1352.0389,
+      "sma50": 1232.1522
     },
     {
-      "close": 1235.2327,
-      "session": "2025-02-03",
-      "sma200": 1385.3164,
-      "sma50": 1248.4415
+      "close": 1262.1501,
+      "session": "2025-03-26",
+      "sma200": 1350.387,
+      "sma50": 1233.7365
     },
     {
-      "close": 1267.256,
-      "session": "2025-02-05",
-      "sma200": 1383.5262,
-      "sma50": 1247.9359
+      "close": 1264.1825,
+      "session": "2025-03-28",
+      "sma200": 1348.5782,
+      "sma50": 1234.4236
     },
     {
-      "close": 1255.8545,
-      "session": "2025-02-07",
-      "sma200": 1381.6376,
-      "sma50": 1247.6434
+      "close": 1240.4377,
+      "session": "2025-04-02",
+      "sma200": 1346.5214,
+      "sma50": 1232.3604
     },
     {
-      "close": 1224.2772,
-      "session": "2025-02-11",
-      "sma200": 1379.5962,
-      "sma50": 1244.7891
+      "close": 1194.3853,
+      "session": "2025-04-04",
+      "sma200": 1344.0668,
+      "sma50": 1230.4291
     },
     {
-      "close": 1205.6876,
-      "session": "2025-02-13",
-      "sma200": 1377.2413,
-      "sma50": 1240.856
+      "close": 1172.078,
+      "session": "2025-04-08",
+      "sma200": 1341.2187,
+      "sma50": 1227.2158
     },
     {
-      "close": 1214.4125,
-      "session": "2025-02-17",
-      "sma200": 1374.8545,
-      "sma50": 1237.5932
+      "close": 1208.5133,
+      "session": "2025-04-11",
+      "sma200": 1338.8314,
+      "sma50": 1226.037
     },
     {
-      "close": 1216.9404,
-      "session": "2025-02-19",
-      "sma200": 1372.9161,
-      "sma50": 1235.4081
+      "close": 1228.6892,
+      "session": "2025-04-16",
+      "sma200": 1336.4582,
+      "sma50": 1225.8556
     },
     {
-      "close": 1217.6345,
-      "session": "2025-02-21",
-      "sma200": 1371.1844,
-      "sma50": 1233.9288
+      "close": 1284.4078,
+      "session": "2025-04-21",
+      "sma200": 1333.9029,
+      "sma50": 1226.6547
     },
     {
-      "close": 1193.6914,
-      "session": "2025-02-25",
-      "sma200": 1369.3328,
-      "sma50": 1232.0441
+      "close": 1288.8694,
+      "session": "2025-04-23",
+      "sma200": 1331.3076,
+      "sma50": 1227.8464
     },
     {
-      "close": 1189.8247,
-      "session": "2025-02-28",
-      "sma200": 1367.32,
-      "sma50": 1230.5272
+      "close": 1289.266,
+      "session": "2025-04-25",
+      "sma200": 1328.859,
+      "sma50": 1228.6841
     },
     {
-      "close": 1151.9518,
-      "session": "2025-03-04",
-      "sma200": 1364.8471,
-      "sma50": 1228.6544
+      "close": 1387.7157,
+      "session": "2025-04-29",
+      "sma200": 1326.8254,
+      "sma50": 1233.6046
     },
     {
-      "close": 1199.2433,
-      "session": "2025-03-06",
-      "sma200": 1362.4829,
-      "sma50": 1227.5817
+      "close": 1407.6437,
+      "session": "2025-05-02",
+      "sma200": 1325.1451,
+      "sma50": 1241.0087
     },
     {
-      "close": 1227.7969,
-      "session": "2025-03-10",
-      "sma200": 1360.2595,
-      "sma50": 1228.701
+      "close": 1408.7343,
+      "session": "2025-05-06",
+      "sma200": 1323.5864,
+      "sma50": 1249.314
     },
     {
-      "close": 1246.2872,
-      "session": "2025-03-12",
-      "sma200": 1358.117,
-      "sma50": 1230.0424
+      "close": 1394.9532,
+      "session": "2025-05-08",
+      "sma200": 1321.8527,
+      "sma50": 1256.5059
     },
     {
-      "close": 1228.2429,
-      "session": "2025-03-17",
-      "sma200": 1356.1321,
-      "sma50": 1229.9195
+      "close": 1424.2006,
+      "session": "2025-05-12",
+      "sma200": 1320.2788,
+      "sma50": 1263.5104
     },
     {
-      "close": 1236.4719,
-      "session": "2025-03-19",
-      "sma200": 1354.3495,
-      "sma50": 1230.4578
+      "close": 1412.2043,
+      "session": "2025-05-14",
+      "sma200": 1319.5929,
+      "sma50": 1271.3903
     },
     {
-      "close": 1265.4219,
-      "session": "2025-03-21",
-      "sma200": 1352.6032,
-      "sma50": 1230.9585
+      "close": 1443.9303,
+      "session": "2025-05-16",
+      "sma200": 1319.2588,
+      "sma50": 1281.2948
     },
     {
-      "close": 1274.444,
-      "session": "2025-03-25",
-      "sma200": 1351.3384,
-      "sma50": 1233.0564
+      "close": 1412.4025,
+      "session": "2025-05-20",
+      "sma200": 1318.498,
+      "sma50": 1291.0912
     },
     {
-      "close": 1267.256,
-      "session": "2025-03-27",
-      "sma200": 1349.4539,
-      "sma50": 1234.2521
+      "close": 1397.3328,
+      "session": "2025-05-22",
+      "sma200": 1317.6564,
+      "sma50": 1301.0274
     },
     {
-      "close": 1241.8751,
-      "session": "2025-04-01",
-      "sma200": 1347.5582,
-      "sma50": 1233.4371
+      "close": 1422.5153,
+      "session": "2025-05-26",
+      "sma200": 1316.9484,
+      "sma50": 1309.0025
     },
     {
-      "close": 1238.0085,
-      "session": "2025-04-03",
-      "sma200": 1345.4117,
-      "sma50": 1231.8647
+      "close": 1400.8029,
+      "session": "2025-05-28",
+      "sma200": 1316.6581,
+      "sma50": 1315.9287
     },
     {
-      "close": 1155.7192,
-      "session": "2025-04-07",
-      "sma200": 1342.639,
-      "sma50": 1228.4868
+      "close": 1408.7343,
+      "session": "2025-05-30",
+      "sma200": 1316.334,
+      "sma50": 1322.5465
     },
     {
-      "close": 1175.201,
-      "session": "2025-04-09",
-      "sma200": 1339.9104,
-      "sma50": 1226.3433
+      "close": 1393.4661,
+      "session": "2025-06-03",
+      "sma200": 1315.8095,
+      "sma50": 1329.3181
     },
     {
-      "close": 1229.4823,
-      "session": "2025-04-15",
-      "sma200": 1337.7947,
-      "sma50": 1226.1282
+      "close": 1430.0502,
+      "session": "2025-06-05",
+      "sma200": 1315.5632,
+      "sma50": 1336.2502
     },
     {
-      "close": 1263.5878,
-      "session": "2025-04-17",
-      "sma200": 1335.2146,
-      "sma50": 1226.042
+      "close": 1436.3954,
+      "session": "2025-06-09",
+      "sma200": 1315.2197,
+      "sma50": 1342.4735
     },
     {
-      "close": 1280.1447,
-      "session": "2025-04-22",
-      "sma200": 1332.5959,
-      "sma50": 1227.5529
+      "close": 1436.4945,
+      "session": "2025-06-11",
+      "sma200": 1314.6882,
+      "sma50": 1348.9951
     },
     {
-      "close": 1290.4557,
-      "session": "2025-04-24",
-      "sma200": 1330.0902,
-      "sma50": 1228.3104
+      "close": 1415.6743,
+      "session": "2025-06-13",
+      "sma200": 1314.0507,
+      "sma50": 1355.265
     },
     {
-      "close": 1357.0803,
-      "session": "2025-04-28",
-      "sma200": 1327.7959,
-      "sma50": 1230.7087
+      "close": 1418.9459,
+      "session": "2025-06-17",
+      "sma200": 1313.3366,
+      "sma50": 1362.5074
     },
     {
-      "close": 1392.9703,
-      "session": "2025-04-30",
-      "sma200": 1325.9336,
-      "sma50": 1236.9785
+      "close": 1421.0281,
+      "session": "2025-06-19",
+      "sma200": 1312.5641,
+      "sma50": 1370.6372
     },
     {
-      "close": 1419.0453,
-      "session": "2025-05-05",
-      "sma200": 1324.4312,
-      "sma50": 1245.2759
+      "close": 1444.3269,
+      "session": "2025-06-23",
+      "sma200": 1312.0542,
+      "sma50": 1382.0408
     },
     {
-      "close": 1393.9618,
-      "session": "2025-05-07",
-      "sma200": 1322.6653,
-      "sma50": 1252.905
+      "close": 1454.7371,
+      "session": "2025-06-25",
+      "sma200": 1311.5308,
+      "sma50": 1392.2288
     },
     {
-      "close": 1365.4084,
-      "session": "2025-05-09",
-      "sma200": 1320.8409,
-      "sma50": 1259.4752
+      "close": 1502.425,
+      "session": "2025-06-27",
+      "sma200": 1311.793,
+      "sma50": 1402.7638
     },
     {
-      "close": 1403.5787,
-      "session": "2025-05-13",
-      "sma200": 1319.8827,
-      "sma50": 1267.2293
+      "close": 1515.3138,
+      "session": "2025-07-01",
+      "sma200": 1312.3137,
+      "sma50": 1411.8652
     },
     {
-      "close": 1441.7491,
-      "session": "2025-05-15",
-      "sma200": 1319.4122,
-      "sma50": 1276.3515
+      "close": 1504.8046,
+      "session": "2025-07-03",
+      "sma200": 1312.8357,
+      "sma50": 1420.6969
     },
     {
-      "close": 1428.4639,
-      "session": "2025-05-19",
-      "sma200": 1318.9459,
-      "sma50": 1286.0676
+      "close": 1528.3016,
+      "session": "2025-07-07",
+      "sma200": 1313.4544,
+      "sma50": 1429.953
     },
     {
-      "close": 1416.9631,
-      "session": "2025-05-21",
-      "sma200": 1318.1072,
-      "sma50": 1296.3914
+      "close": 1505.9943,
+      "session": "2025-07-09",
+      "sma200": 1314.0535,
+      "sma50": 1435.6657
     },
     {
-      "close": 1414.5839,
-      "session": "2025-05-23",
-      "sma200": 1317.2431,
-      "sma50": 1305.3342
+      "close": 1482.3981,
+      "session": "2025-07-11",
+      "sma200": 1314.3351,
+      "sma50": 1439.3855
     },
     {
-      "close": 1409.924,
-      "session": "2025-05-27",
-      "sma200": 1316.8476,
-      "sma50": 1312.6451
+      "close": 1472.682,
+      "session": "2025-07-15",
+      "sma200": 1314.2674,
+      "sma50": 1441.7035
     },
     {
-      "close": 1405.6609,
-      "session": "2025-05-29",
-      "sma200": 1316.4496,
-      "sma50": 1319.1162
+      "close": 1463.759,
+      "session": "2025-07-17",
+      "sma200": 1314.1192,
+      "sma50": 1444.658
     },
     {
-      "close": 1401.5958,
-      "session": "2025-06-02",
-      "sma200": 1316.0583,
-      "sma50": 1326.0136
+      "close": 1416.3683,
+      "session": "2025-07-21",
+      "sma200": 1313.6326,
+      "sma50": 1446.4604
     },
     {
-      "close": 1411.312,
-      "session": "2025-06-04",
-      "sma200": 1315.6351,
-      "sma50": 1332.8149
-    },
-    {
-      "close": 1431.1407,
-      "session": "2025-06-06",
-      "sma200": 1315.416,
-      "sma50": 1339.5646
-    },
-    {
-      "close": 1426.1835,
-      "session": "2025-06-10",
-      "sma200": 1314.9349,
-      "sma50": 1345.5083
-    },
-    {
-      "close": 1429.2571,
-      "session": "2025-06-12",
-      "sma200": 1314.408,
-      "sma50": 1352.2352
-    },
-    {
-      "close": 1425.4896,
-      "session": "2025-06-16",
-      "sma200": 1313.6799,
-      "sma50": 1358.9373
-    },
-    {
-      "close": 1417.8555,
-      "session": "2025-06-18",
-      "sma200": 1312.9985,
-      "sma50": 1366.1044
-    },
-    {
-      "close": 1453.6464,
-      "session": "2025-06-20",
-      "sma200": 1312.3489,
-      "sma50": 1376.5958
-    },
-    {
-      "close": 1438.3783,
-      "session": "2025-06-24",
-      "sma200": 1311.765,
-      "sma50": 1387.3043
-    },
-    {
-      "close": 1482.4973,
-      "session": "2025-06-26",
-      "sma200": 1311.5423,
-      "sma50": 1397.2891
-    },
-    {
-      "close": 1487.7518,
-      "session": "2025-06-30",
-      "sma200": 1311.9822,
-      "sma50": 1407.2471
-    },
-    {
-      "close": 1505.796,
-      "session": "2025-07-02",
-      "sma200": 1312.6473,
-      "sma50": 1416.3782
-    },
-    {
-      "close": 1514.2234,
-      "session": "2025-07-04",
-      "sma200": 1313.1067,
-      "sma50": 1425.1723
-    },
-    {
-      "close": 1524.4349,
-      "session": "2025-07-08",
-      "sma200": 1313.7781,
-      "sma50": 1433.3001
-    },
-    {
-      "close": 1504.2096,
-      "session": "2025-07-10",
-      "sma200": 1314.2891,
-      "sma50": 1437.8905
-    },
-    {
-      "close": 1470.9965,
-      "session": "2025-07-14",
-      "sma200": 1314.2871,
-      "sma50": 1440.4246
-    },
-    {
-      "close": 1472.8802,
-      "session": "2025-07-16",
-      "sma200": 1314.226,
-      "sma50": 1443.2819
-    },
-    {
-      "close": 1463.3625,
-      "session": "2025-07-18",
-      "sma200": 1313.8705,
-      "sma50": 1446.6171
-    },
-    {
-      "close": 1400.7036,
-      "session": "2025-07-22",
-      "sma200": 1313.3748,
-      "sma50": 1446.403
-    },
-    {
-      "close": 1390.8884,
-      "session": "2025-07-24",
-      "sma200": 1313.5433,
-      "sma50": 1445.3897
-    },
-    {
-      "close": 1375.7192,
-      "session": "2025-07-28",
-      "sma200": 1313.5989,
-      "sma50": 1443.0519
-    },
-    {
-      "close": 1398.0266,
-      "session": "2025-07-30",
-      "sma200": 1314.0032,
-      "sma50": 1442.5244
-    },
-    {
-      "close": 1381.7671,
-      "session": "2025-08-01",
-      "sma200": 1314.1979,
-      "sma50": 1441.4874
+      "close": 1412.4025,
+      "session": "2025-07-23",
+      "sma200": 1313.4621,
+      "sma50": 1446.4069
     },
     {
       "close": 1379.7842,
-      "session": "2025-08-05",
-      "sma200": 1314.7189,
-      "sma50": 1440.4226
+      "session": "2025-07-25",
+      "sma200": 1313.6473,
+      "sma50": 1444.1068
     },
     {
-      "close": 1377.504,
-      "session": "2025-08-07",
-      "sma200": 1315.0484,
-      "sma50": 1439.4609
+      "close": 1404.9668,
+      "session": "2025-07-29",
+      "sma200": 1313.8096,
+      "sma50": 1442.9031
     },
     {
-      "close": 1374.3313,
-      "session": "2025-08-11",
-      "sma200": 1315.2539,
-      "sma50": 1437.8627
+      "close": 1378.297,
+      "session": "2025-07-31",
+      "sma200": 1314.0929,
+      "sma50": 1442.1437
     },
     {
-      "close": 1370.7621,
-      "session": "2025-08-13",
-      "sma200": 1315.6737,
-      "sma50": 1436.554
+      "close": 1399.4147,
+      "session": "2025-08-04",
+      "sma200": 1314.5324,
+      "sma50": 1441.0254
     },
     {
-      "close": 1375.3409,
-      "session": "2025-08-18",
-      "sma200": 1316.1907,
-      "sma50": 1434.1865
+      "close": 1380.8749,
+      "session": "2025-08-06",
+      "sma200": 1314.8992,
+      "sma50": 1440.024
     },
     {
-      "close": 1406.4969,
-      "session": "2025-08-20",
-      "sma200": 1316.9864,
-      "sma50": 1433.3362
+      "close": 1356.0889,
+      "session": "2025-08-08",
+      "sma200": 1315.0415,
+      "sma50": 1438.408
     },
     {
-      "close": 1402.7144,
-      "session": "2025-08-22",
-      "sma200": 1317.852,
-      "sma50": 1432.4403
+      "close": 1368.5811,
+      "session": "2025-08-12",
+      "sma200": 1315.4615,
+      "sma50": 1437.365
     },
     {
-      "close": 1378.5262,
-      "session": "2025-08-26",
-      "sma200": 1318.8495,
-      "sma50": 1431.3095
+      "close": 1367.4774,
+      "session": "2025-08-14",
+      "sma200": 1315.9286,
+      "sma50": 1435.3025
     },
     {
-      "close": 1350.9537,
-      "session": "2025-08-29",
-      "sma200": 1319.4595,
-      "sma50": 1429.183
+      "close": 1413.5642,
+      "session": "2025-08-19",
+      "sma200": 1316.6159,
+      "sma50": 1433.7299
     },
     {
-      "close": 1360.2109,
-      "session": "2025-09-02",
-      "sma200": 1320.3261,
-      "sma50": 1425.8471
+      "close": 1418.2427,
+      "session": "2025-08-21",
+      "sma200": 1317.4744,
+      "sma50": 1432.9711
     },
     {
-      "close": 1353.0441,
-      "session": "2025-09-04",
-      "sma200": 1321.3994,
-      "sma50": 1422.5795
+      "close": 1406.0988,
+      "session": "2025-08-25",
+      "sma200": 1318.4275,
+      "sma50": 1432.2488
     },
     {
-      "close": 1372.1558,
-      "session": "2025-09-08",
-      "sma200": 1322.5701,
-      "sma50": 1418.6514
+      "close": 1379.5217,
+      "session": "2025-08-28",
+      "sma200": 1319.1771,
+      "sma50": 1430.521
     },
     {
-      "close": 1370.6626,
-      "session": "2025-09-10",
-      "sma200": 1324.055,
-      "sma50": 1413.6584
+      "close": 1347.6689,
+      "session": "2025-09-01",
+      "sma200": 1319.8341,
+      "sma50": 1427.7158
     },
     {
-      "close": 1388.5798,
-      "session": "2025-09-12",
-      "sma200": 1325.2298,
-      "sma50": 1408.5465
-    },
-    {
-      "close": 1398.8324,
-      "session": "2025-09-16",
-      "sma200": 1326.3546,
-      "sma50": 1403.9998
-    },
-    {
-      "close": 1408.4877,
-      "session": "2025-09-18",
-      "sma200": 1327.7282,
-      "sma50": 1399.2607
-    },
-    {
-      "close": 1384.2,
-      "session": "2025-09-22",
-      "sma200": 1328.6043,
-      "sma50": 1394.7591
-    },
-    {
-      "close": 1376.635,
-      "session": "2025-09-24",
-      "sma200": 1329.3621,
-      "sma50": 1390.8919
-    },
-    {
-      "close": 1371.2599,
-      "session": "2025-09-26",
-      "sma200": 1330.1269,
-      "sma50": 1386.7276
-    },
-    {
-      "close": 1357.7224,
-      "session": "2025-09-30",
-      "sma200": 1331.0424,
-      "sma50": 1382.6692
-    },
-    {
-      "close": 1357.1252,
-      "session": "2025-10-03",
-      "sma200": 1332.0698,
-      "sma50": 1380.7183
-    },
-    {
-      "close": 1378.4268,
-      "session": "2025-10-07",
-      "sma200": 1333.3449,
-      "sma50": 1379.5945
-    },
-    {
-      "close": 1371.459,
-      "session": "2025-10-09",
-      "sma200": 1334.6956,
-      "sma50": 1379.1357
+      "close": 1366.2828,
+      "session": "2025-09-03",
+      "sma200": 1320.8408,
+      "sma50": 1424.2862
     },
     {
       "close": 1368.6719,
-      "session": "2025-10-13",
-      "sma200": 1336.3816,
-      "sma50": 1377.9561
+      "session": "2025-09-05",
+      "sma200": 1321.959,
+      "sma50": 1420.8582
     },
     {
-      "close": 1367.9751,
-      "session": "2025-10-15",
-      "sma200": 1337.9772,
-      "sma50": 1377.5057
+      "close": 1369.8662,
+      "session": "2025-09-09",
+      "sma200": 1323.2643,
+      "sma50": 1416.0002
     },
     {
-      "close": 1410.2795,
-      "session": "2025-10-17",
-      "sma200": 1339.9333,
-      "sma50": 1377.9646
+      "close": 1376.9337,
+      "session": "2025-09-11",
+      "sma200": 1324.6668,
+      "sma50": 1410.8908
     },
     {
-      "close": 1458.4567,
-      "session": "2025-10-21",
-      "sma200": 1342.4467,
-      "sma50": 1381.1671
+      "close": 1392.86,
+      "session": "2025-09-15",
+      "sma200": 1325.7711,
+      "sma50": 1406.3076
     },
     {
-      "close": 1444.9193,
-      "session": "2025-10-24",
-      "sma200": 1344.5219,
-      "sma50": 1384.2918
+      "close": 1407.2933,
+      "session": "2025-09-17",
+      "sma200": 1327.0914,
+      "sma50": 1401.5796
     },
     {
-      "close": 1480.0569,
-      "session": "2025-10-28",
-      "sma200": 1347.1195,
-      "sma50": 1388.6515
+      "close": 1400.9227,
+      "session": "2025-09-19",
+      "sma200": 1328.2431,
+      "sma50": 1397.1593
     },
     {
-      "close": 1481.6494,
-      "session": "2025-10-30",
-      "sma200": 1349.5208,
-      "sma50": 1393.3736
+      "close": 1383.4038,
+      "session": "2025-09-23",
+      "sma200": 1329.0326,
+      "sma50": 1392.7792
     },
     {
-      "close": 1477.8669,
-      "session": "2025-11-03",
-      "sma200": 1352.0054,
-      "sma50": 1396.1209
+      "close": 1366.0839,
+      "session": "2025-09-25",
+      "sma200": 1329.6909,
+      "sma50": 1388.76
     },
     {
-      "close": 1489.2145,
-      "session": "2025-11-06",
-      "sma200": 1354.435,
-      "sma50": 1398.8125
+      "close": 1366.4819,
+      "session": "2025-09-29",
+      "sma200": 1330.5901,
+      "sma50": 1384.782
     },
     {
-      "close": 1482.4458,
-      "session": "2025-11-10",
-      "sma200": 1356.4692,
-      "sma50": 1402.1928
+      "close": 1362.4008,
+      "session": "2025-10-01",
+      "sma200": 1331.594,
+      "sma50": 1381.5899
     },
     {
-      "close": 1504.5436,
-      "session": "2025-11-12",
-      "sma200": 1358.6392,
-      "sma50": 1407.4047
+      "close": 1368.6719,
+      "session": "2025-10-06",
+      "sma200": 1332.626,
+      "sma50": 1379.8437
+    },
+    {
+      "close": 1361.1068,
+      "session": "2025-10-08",
+      "sma200": 1333.9379,
+      "sma50": 1379.2209
+    },
+    {
+      "close": 1375.3409,
+      "session": "2025-10-10",
+      "sma200": 1335.5974,
+      "sma50": 1378.5432
+    },
+    {
+      "close": 1369.5677,
+      "session": "2025-10-14",
+      "sma200": 1337.168,
+      "sma50": 1377.7815
+    },
+    {
+      "close": 1391.8646,
+      "session": "2025-10-16",
+      "sma200": 1338.8836,
+      "sma50": 1377.3547
+    },
+    {
+      "close": 1460.0493,
+      "session": "2025-10-20",
+      "sma200": 1341.2083,
+      "sma50": 1379.5481
+    },
+    {
+      "close": 1441.734,
+      "session": "2025-10-23",
+      "sma200": 1343.4995,
+      "sma50": 1382.88
+    },
+    {
+      "close": 1477.2697,
+      "session": "2025-10-27",
+      "sma200": 1345.8704,
+      "sma50": 1386.4656
+    },
+    {
+      "close": 1497.2771,
+      "session": "2025-10-29",
+      "sma200": 1348.3326,
+      "sma50": 1391.2475
+    },
+    {
+      "close": 1479.5592,
+      "session": "2025-10-31",
+      "sma200": 1350.7623,
+      "sma50": 1394.6935
+    },
+    {
+      "close": 1466.3203,
+      "session": "2025-11-04",
+      "sma200": 1353.1963,
+      "sma50": 1397.0825
+    },
+    {
+      "close": 1471.1978,
+      "session": "2025-11-07",
+      "sma200": 1355.5129,
+      "sma50": 1400.1145
+    },
+    {
+      "close": 1486.527,
+      "session": "2025-11-11",
+      "sma200": 1357.4304,
+      "sma50": 1404.333
+    },
+    {
+      "close": 1503.9464,
+      "session": "2025-11-13",
+      "sma200": 1359.8281,
+      "sma50": 1410.5303
+    },
+    {
+      "close": 1511.3124,
+      "session": "2025-11-17",
+      "sma200": 1362.5019,
+      "sma50": 1416.4649
     },
     {
       "close": 1511.9095,
-      "session": "2025-11-14",
-      "sma200": 1361.1235,
-      "sma50": 1413.5643
+      "session": "2025-11-19",
+      "sma200": 1365.4102,
+      "sma50": 1422.5169
     },
     {
-      "close": 1512.4072,
-      "session": "2025-11-18",
-      "sma200": 1363.9698,
-      "sma50": 1419.6521
+      "close": 1539.4821,
+      "session": "2025-11-21",
+      "sma200": 1368.4813,
+      "sma50": 1429.3055
     },
     {
-      "close": 1541.9706,
-      "session": "2025-11-20",
-      "sma200": 1366.9955,
-      "sma50": 1425.9132
+      "close": 1532.6138,
+      "session": "2025-11-25",
+      "sma200": 1371.2483,
+      "sma50": 1435.5825
     },
     {
-      "close": 1528.8313,
-      "session": "2025-11-24",
-      "sma200": 1369.8541,
-      "sma50": 1432.4689
+      "close": 1556.2047,
+      "session": "2025-11-27",
+      "sma200": 1374.2955,
+      "sma50": 1442.3313
     },
     {
-      "close": 1562.6748,
-      "session": "2025-11-26",
-      "sma200": 1372.8855,
-      "sma50": 1439.0644
+      "close": 1558.8923,
+      "session": "2025-12-01",
+      "sma200": 1377.2023,
+      "sma50": 1448.5923
     },
     {
-      "close": 1560.2859,
-      "session": "2025-11-28",
-      "sma200": 1375.7607,
-      "sma50": 1445.5603
+      "close": 1531.718,
+      "session": "2025-12-03",
+      "sma200": 1380.0629,
+      "sma50": 1453.8221
     },
     {
-      "close": 1539.1835,
-      "session": "2025-12-02",
-      "sma200": 1378.6189,
-      "sma50": 1451.2062
+      "close": 1533.5096,
+      "session": "2025-12-05",
+      "sma200": 1383.2211,
+      "sma50": 1459.7109
     },
     {
-      "close": 1528.5327,
-      "session": "2025-12-04",
-      "sma200": 1381.5842,
-      "sma50": 1456.7088
+      "close": 1522.3612,
+      "session": "2025-12-09",
+      "sma200": 1386.4498,
+      "sma50": 1466.0217
     },
     {
-      "close": 1535.8987,
-      "session": "2025-12-08",
-      "sma200": 1384.8721,
-      "sma50": 1462.8962
+      "close": 1537.8894,
+      "session": "2025-12-11",
+      "sma200": 1389.6418,
+      "sma50": 1472.6212
     },
     {
-      "close": 1529.8268,
-      "session": "2025-12-10",
-      "sma200": 1388.0269,
-      "sma50": 1469.1931
-    },
-    {
-      "close": 1549.3365,
-      "session": "2025-12-12",
-      "sma200": 1391.3038,
-      "sma50": 1476.4535
-    },
-    {
-      "close": 1535.2019,
-      "session": "2025-12-16",
-      "sma200": 1394.5246,
-      "sma50": 1483.7478
+      "close": 1549.0378,
+      "session": "2025-12-15",
+      "sma200": 1392.9367,
+      "sma50": 1480.1862
     },
     {
       "close": 1537.2922,
-      "session": "2025-12-18",
-      "sma200": 1397.9083,
-      "sma50": 1490.2975
+      "session": "2025-12-17",
+      "sma200": 1396.1903,
+      "sma50": 1487.1202
     },
     {
-      "close": 1568.1495,
-      "session": "2025-12-22",
-      "sma200": 1401.6056,
-      "sma50": 1498.1671
+      "close": 1557.8969,
+      "session": "2025-12-19",
+      "sma200": 1399.7139,
+      "sma50": 1494.2333
     },
     {
-      "close": 1551.0287,
-      "session": "2025-12-24",
-      "sma200": 1405.6122,
-      "sma50": 1505.5768
+      "close": 1563.4711,
+      "session": "2025-12-23",
+      "sma200": 1403.6168,
+      "sma50": 1501.9297
     },
     {
-      "close": 1538.4867,
-      "session": "2025-12-29",
-      "sma200": 1409.2409,
-      "sma50": 1512.6362
+      "close": 1552.024,
+      "session": "2025-12-26",
+      "sma200": 1407.5446,
+      "sma50": 1509.226
     },
     {
-      "close": 1563.1726,
-      "session": "2025-12-31",
-      "sma200": 1412.3858,
-      "sma50": 1518.511
+      "close": 1532.7134,
+      "session": "2025-12-30",
+      "sma200": 1410.7089,
+      "sma50": 1515.4532
     },
     {
-      "close": 1584.9718,
-      "session": "2026-01-02",
-      "sma200": 1415.7379,
-      "sma50": 1523.2073
+      "close": 1568.3485,
+      "session": "2026-01-01",
+      "sma200": 1414.0444,
+      "sma50": 1520.677
     },
     {
-      "close": 1500.6615,
-      "session": "2026-01-06",
-      "sma200": 1418.7681,
-      "sma50": 1526.9042
+      "close": 1570.837,
+      "session": "2026-01-05",
+      "sma200": 1417.406,
+      "sma50": 1525.7894
     },
     {
-      "close": 1463.8318,
-      "session": "2026-01-08",
-      "sma200": 1421.25,
-      "sma50": 1526.9799
+      "close": 1497.2771,
+      "session": "2026-01-07",
+      "sma200": 1420.1132,
+      "sma50": 1527.3044
     },
     {
-      "close": 1476.3738,
-      "session": "2026-01-12",
-      "sma200": 1423.3559,
-      "sma50": 1526.299
+      "close": 1468.5103,
+      "session": "2026-01-09",
+      "sma200": 1422.3012,
+      "sma50": 1526.4045
+    },
+    {
+      "close": 1446.1138,
+      "session": "2026-01-13",
+      "sma200": 1424.1317,
+      "sma50": 1525.6301
     },
     {
       "close": 1452.0862,
-      "session": "2026-01-14",
-      "sma200": 1425.02,
-      "sma50": 1525.1145
+      "session": "2026-01-15",
+      "sma200": 1425.9696,
+      "sma50": 1524.8298
     },
     {
-      "close": 1451.1903,
-      "session": "2026-01-16",
-      "sma200": 1426.8893,
-      "sma50": 1524.0693
+      "close": 1407.0941,
+      "session": "2026-01-19",
+      "sma200": 1427.6039,
+      "sma50": 1522.7873
     },
     {
-      "close": 1387.5844,
-      "session": "2026-01-20",
-      "sma200": 1428.3324,
-      "sma50": 1520.89
+      "close": 1398.1356,
+      "session": "2026-01-21",
+      "sma200": 1429.1209,
+      "sma50": 1519.1222
     },
     {
-      "close": 1396.0453,
-      "session": "2026-01-22",
-      "sma200": 1429.9111,
-      "sma50": 1516.9522
+      "close": 1379.7207,
+      "session": "2026-01-23",
+      "sma200": 1430.8378,
+      "sma50": 1514.4677
     },
     {
-      "close": 1374.1465,
-      "session": "2026-01-27",
-      "sma200": 1431.9299,
-      "sma50": 1511.7125
+      "close": 1390.2719,
+      "session": "2026-01-28",
+      "sma200": 1433.0209,
+      "sma50": 1509.2916
     },
     {
-      "close": 1384.5981,
-      "session": "2026-01-29",
-      "sma200": 1434.0679,
-      "sma50": 1506.7355
-    },
-    {
-      "close": 1384.001,
-      "session": "2026-02-02",
-      "sma200": 1435.7428,
-      "sma50": 1501.1174
-    },
-    {
-      "close": 1450.0955,
-      "session": "2026-02-04",
-      "sma200": 1437.6843,
-      "sma50": 1497.3628
-    },
-    {
-      "close": 1444.123,
-      "session": "2026-02-06",
-      "sma200": 1439.2659,
-      "sma50": 1493.0746
-    },
-    {
-      "close": 1451.7875,
-      "session": "2026-02-10",
-      "sma200": 1440.9026,
-      "sma50": 1488.878
-    },
-    {
-      "close": 1442.2317,
-      "session": "2026-02-12",
-      "sma200": 1442.1917,
-      "sma50": 1485.0
+      "close": 1388.9779,
+      "session": "2026-01-30",
+      "sma200": 1434.9702,
+      "sma50": 1504.2768
     },
     {
       "close": 1430.486,
-      "session": "2026-02-16",
-      "sma200": 1442.5061,
-      "sma50": 1480.666
+      "session": "2026-02-03",
+      "sma200": 1436.7518,
+      "sma50": 1498.9375
     },
     {
-      "close": 1434.6667,
-      "session": "2026-02-18",
-      "sma200": 1442.6282,
-      "sma50": 1476.3002
+      "close": 1436.7571,
+      "session": "2026-02-05",
+      "sma200": 1438.446,
+      "sma50": 1495.4457
     },
     {
-      "close": 1412.8676,
-      "session": "2026-02-20",
-      "sma200": 1442.6941,
-      "sma50": 1471.574
+      "close": 1454.8733,
+      "session": "2026-02-09",
+      "sma200": 1440.096,
+      "sma50": 1491.048
     },
     {
-      "close": 1422.2242,
-      "session": "2026-02-24",
-      "sma200": 1443.1106,
-      "sma50": 1466.7026
+      "close": 1461.9406,
+      "session": "2026-02-11",
+      "sma200": 1441.766,
+      "sma50": 1486.939
     },
     {
-      "close": 1400.3256,
-      "session": "2026-02-26",
-      "sma200": 1442.9336,
-      "sma50": 1460.8656
+      "close": 1413.0665,
+      "session": "2026-02-13",
+      "sma200": 1442.3185,
+      "sma50": 1482.6269
     },
     {
-      "close": 1351.75,
-      "session": "2026-03-02",
-      "sma200": 1442.3601,
-      "sma50": 1454.1586
+      "close": 1416.4509,
+      "session": "2026-02-17",
+      "sma200": 1442.5501,
+      "sma50": 1478.3248
     },
     {
-      "close": 1383.0056,
-      "session": "2026-03-05",
-      "sma200": 1441.6072,
-      "sma50": 1446.0739
+      "close": 1403.0131,
+      "session": "2026-02-19",
+      "sma200": 1442.5996,
+      "sma50": 1473.9132
     },
     {
-      "close": 1417.4463,
-      "session": "2026-03-09",
-      "sma200": 1441.5392,
-      "sma50": 1440.0996
+      "close": 1421.4279,
+      "session": "2026-02-23",
+      "sma200": 1442.8265,
+      "sma50": 1469.2448
     },
     {
-      "close": 1383.8018,
-      "session": "2026-03-11",
-      "sma200": 1441.4102,
-      "sma50": 1434.0117
+      "close": 1392.0637,
+      "session": "2026-02-25",
+      "sma200": 1442.9499,
+      "sma50": 1463.5631
     },
     {
-      "close": 1374.3456,
-      "session": "2026-03-13",
-      "sma200": 1441.0487,
-      "sma50": 1427.2968
+      "close": 1387.4849,
+      "session": "2026-02-27",
+      "sma200": 1442.81,
+      "sma50": 1457.8694
     },
     {
-      "close": 1391.1677,
-      "session": "2026-03-17",
-      "sma200": 1440.9157,
-      "sma50": 1419.8273
+      "close": 1338.8099,
+      "session": "2026-03-04",
+      "sma200": 1441.8344,
+      "sma50": 1449.7768
     },
     {
-      "close": 1378.4268,
-      "session": "2026-03-19",
-      "sma200": 1440.7642,
-      "sma50": 1413.9982
+      "close": 1398.3347,
+      "session": "2026-03-06",
+      "sma200": 1441.5368,
+      "sma50": 1442.7712
     },
     {
-      "close": 1401.3209,
-      "session": "2026-03-23",
-      "sma200": 1440.7864,
-      "sma50": 1410.9603
+      "close": 1402.3163,
+      "session": "2026-03-10",
+      "sma200": 1441.5642,
+      "sma50": 1437.1054
     },
     {
-      "close": 1406.5964,
-      "session": "2026-03-25",
-      "sma200": 1440.5399,
-      "sma50": 1408.3006
+      "close": 1385.7926,
+      "session": "2026-03-12",
+      "sma200": 1441.2266,
+      "sma50": 1431.0733
     },
     {
-      "close": 1337.715,
-      "session": "2026-03-30",
-      "sma200": 1439.6251,
-      "sma50": 1403.9288
+      "close": 1388.6793,
+      "session": "2026-03-16",
+      "sma200": 1440.9881,
+      "sma50": 1423.7034
     },
     {
-      "close": 1344.2845,
-      "session": "2026-04-02",
-      "sma200": 1438.8323,
-      "sma50": 1400.0069
+      "close": 1401.6195,
+      "session": "2026-03-18",
+      "sma200": 1440.8801,
+      "sma50": 1416.4429
     },
     {
-      "close": 1298.5958,
-      "session": "2026-04-07",
-      "sma200": 1437.6129,
-      "sma50": 1396.0592
+      "close": 1407.8905,
+      "session": "2026-03-20",
+      "sma200": 1440.8364,
+      "sma50": 1412.2105
     },
     {
-      "close": 1323.8789,
-      "session": "2026-04-09",
-      "sma200": 1436.7563,
-      "sma50": 1393.4851
+      "close": 1405.3025,
+      "session": "2026-03-24",
+      "sma200": 1440.6627,
+      "sma50": 1409.6961
     },
     {
-      "close": 1309.0475,
-      "session": "2026-04-13",
-      "sma200": 1435.6481,
-      "sma50": 1391.4684
+      "close": 1341.8956,
+      "session": "2026-03-27",
+      "sma200": 1440.0674,
+      "sma50": 1406.2162
     },
     {
-      "close": 1337.1178,
-      "session": "2026-04-16",
-      "sma200": 1434.6097,
-      "sma50": 1389.4717
+      "close": 1362.8984,
+      "session": "2026-04-01",
+      "sma200": 1439.2571,
+      "sma50": 1402.1451
     },
     {
-      "close": 1357.0258,
-      "session": "2026-04-20",
-      "sma200": 1433.5022,
-      "sma50": 1388.327
+      "close": 1298.6953,
+      "session": "2026-04-06",
+      "sma200": 1438.2474,
+      "sma50": 1397.839
     },
     {
-      "close": 1355.8312,
-      "session": "2026-04-22",
-      "sma200": 1432.0659,
-      "sma50": 1384.7734
+      "close": 1341.597,
+      "session": "2026-04-08",
+      "sma200": 1437.2261,
+      "sma50": 1394.9284
     },
     {
-      "close": 1321.6891,
-      "session": "2026-04-24",
-      "sma200": 1430.2549,
-      "sma50": 1380.3339
+      "close": 1343.986,
+      "session": "2026-04-10",
+      "sma200": 1436.3711,
+      "sma50": 1392.7704
     },
     {
-      "close": 1382.5078,
-      "session": "2026-04-28",
-      "sma200": 1428.8698,
-      "sma50": 1377.0411
+      "close": 1337.9141,
+      "session": "2026-04-15",
+      "sma200": 1435.116,
+      "sma50": 1390.4213
     },
     {
-      "close": 1424.2151,
-      "session": "2026-04-30",
-      "sma200": 1427.8214,
-      "sma50": 1375.8188
+      "close": 1358.7179,
+      "session": "2026-04-17",
+      "sma200": 1434.1296,
+      "sma50": 1388.8665
     },
     {
-      "close": 1456.864,
-      "session": "2026-05-05",
-      "sma200": 1427.3365,
-      "sma50": 1377.2123
+      "close": 1347.0718,
+      "session": "2026-04-21",
+      "sma200": 1432.7255,
+      "sma50": 1386.6587
     },
     {
-      "close": 1429.5901,
-      "session": "2026-05-07",
-      "sma200": 1426.8739,
-      "sma50": 1377.4074
+      "close": 1337.2173,
+      "session": "2026-04-23",
+      "sma200": 1431.1754,
+      "sma50": 1382.7826
     },
     {
-      "close": 1381.811,
-      "session": "2026-05-11",
-      "sma200": 1426.1982,
-      "sma50": 1377.2979
+      "close": 1359.5142,
+      "session": "2026-04-27",
+      "sma200": 1429.5284,
+      "sma50": 1378.4267
     },
     {
-      "close": 1352.5464,
-      "session": "2026-05-13",
-      "sma200": 1425.1139,
-      "sma50": 1374.6303
+      "close": 1418.8398,
+      "session": "2026-04-29",
+      "sma200": 1428.3225,
+      "sma50": 1376.1791
     },
     {
-      "close": 1330.2495,
-      "session": "2026-05-15",
-      "sma200": 1424.4574,
-      "sma50": 1372.4981
+      "close": 1456.3663,
+      "session": "2026-05-04",
+      "sma200": 1427.5733,
+      "sma50": 1376.6848
     },
     {
-      "close": 1316.6124,
-      "session": "2026-05-19",
-      "sma200": 1423.6728,
-      "sma50": 1370.6407
+      "close": 1431.2823,
+      "session": "2026-05-06",
+      "sma200": 1427.081,
+      "sma50": 1377.509
     },
     {
-      "close": 1343.3887,
-      "session": "2026-05-21",
-      "sma200": 1423.3794,
-      "sma50": 1370.141
+      "close": 1428.5947,
+      "session": "2026-05-08",
+      "sma200": 1426.6535,
+      "sma50": 1377.9191
     },
     {
-      "close": 1360.7086,
-      "session": "2026-05-25",
-      "sma200": 1422.9094,
-      "sma50": 1368.0049
+      "close": 1357.7224,
+      "session": "2026-05-12",
+      "sma200": 1425.668,
+      "sma50": 1376.0238
     },
     {
-      "close": 1344.2845,
-      "session": "2026-05-27",
-      "sma200": 1422.5807,
-      "sma50": 1366.1694
+      "close": 1355.5326,
+      "session": "2026-05-14",
+      "sma200": 1424.8097,
+      "sma50": 1373.8997
     },
     {
-      "close": 1313.9249,
-      "session": "2026-06-01",
-      "sma200": 1421.83,
-      "sma50": 1363.5475
+      "close": 1329.7518,
+      "session": "2026-05-18",
+      "sma200": 1424.0442,
+      "sma50": 1371.3435
     },
     {
-      "close": 1307.1562,
-      "session": "2026-06-03",
-      "sma200": 1421.1166,
-      "sma50": 1360.2647
+      "close": 1353.4421,
+      "session": "2026-05-20",
+      "sma200": 1423.5411,
+      "sma50": 1370.9334
     },
     {
-      "close": 1291.0,
-      "session": "2026-06-05",
-      "sma200": 1420.408,
-      "sma50": 1356.4378
+      "close": 1348.2661,
+      "session": "2026-05-22",
+      "sma200": 1423.0959,
+      "sma50": 1369.1397
     },
     {
-      "close": 1269.2,
-      "session": "2026-06-09",
-      "sma200": 1419.3738,
-      "sma50": 1350.9035
+      "close": 1350.058,
+      "session": "2026-05-26",
+      "sma200": 1422.7682,
+      "sma50": 1366.9597
     },
     {
-      "close": 1263.0,
-      "session": "2026-06-11",
-      "sma200": 1418.2687,
-      "sma50": 1345.1016
+      "close": 1315.1194,
+      "session": "2026-05-29",
+      "sma200": 1422.1593,
+      "sma50": 1364.7559
     },
     {
-      "close": 1307.0,
-      "session": "2026-06-15",
-      "sma200": 1417.1684,
-      "sma50": 1343.5093
+      "close": 1308.5498,
+      "session": "2026-06-02",
+      "sma200": 1421.4683,
+      "sma50": 1361.9449
     },
     {
-      "close": 1332.7,
-      "session": "2026-06-17",
-      "sma200": 1416.3711,
-      "sma50": 1342.5957
+      "close": 1297.7,
+      "session": "2026-06-04",
+      "sma200": 1420.8247,
+      "sma50": 1358.1863
     },
     {
-      "close": 1309.5,
-      "session": "2026-06-19",
-      "sma200": 1415.636,
-      "sma50": 1343.4019
+      "close": 1263.3,
+      "session": "2026-06-08",
+      "sma200": 1419.8816,
+      "sma50": 1353.546
     },
     {
-      "close": 1309.5,
-      "session": "2026-06-23",
-      "sma200": 1415.1636,
-      "sma50": 1342.8123
-    },
-    {
-      "close": 1318.1,
-      "session": "2026-06-25",
-      "sma200": 1414.7827,
-      "sma50": 1342.3857
-    },
-    {
-      "close": 1293.9,
-      "session": "2026-06-30",
-      "sma200": 1414.1606,
-      "sma50": 1340.783
-    },
-    {
-      "close": 1303.5,
-      "session": "2026-07-02",
-      "sma200": 1413.5139,
-      "sma50": 1338.6982
-    },
-    {
-      "close": 1321.3,
-      "session": "2026-07-06",
-      "sma200": 1412.9378,
-      "sma50": 1337.1461
-    },
-    {
-      "close": 1275.9,
-      "session": "2026-07-08",
-      "sma200": 1412.0317,
-      "sma50": 1335.654
-    },
-    {
-      "close": 1307.8,
-      "session": "2026-07-10",
-      "sma200": 1411.0113,
-      "sma50": 1332.5655
+      "close": 1258.8,
+      "session": "2026-06-10",
+      "sma200": 1418.8304,
+      "sma50": 1347.9735
     },
     {
       "close": 1293.0,
-      "session": "2026-07-14",
-      "sma200": 1409.8819,
-      "sma50": 1327.5024
+      "session": "2026-06-12",
+      "sma200": 1417.6659,
+      "sma50": 1344.1236
     },
     {
-      "close": 1296.6,
-      "session": "2026-07-16",
-      "sma200": 1408.9167,
-      "sma50": 1321.0798
+      "close": 1328.8,
+      "session": "2026-06-16",
+      "sma200": 1416.7212,
+      "sma50": 1342.8274
     },
     {
-      "close": 1323.1,
-      "session": "2026-07-20",
-      "sma200": 1408.368,
-      "sma50": 1316.8684
+      "close": 1328.1,
+      "session": "2026-06-18",
+      "sma200": 1415.9811,
+      "sma50": 1343.1838
     },
     {
-      "close": 1288.6,
-      "session": "2026-07-22",
-      "sma200": 1407.6428,
-      "sma50": 1312.5063
+      "close": 1326.5,
+      "session": "2026-06-22",
+      "sma200": 1415.3709,
+      "sma50": 1343.0999
     },
     {
-      "close": 1278.0,
-      "session": "2026-07-24",
-      "sma200": 1406.7728,
-      "sma50": 1309.3049
+      "close": 1313.6,
+      "session": "2026-06-24",
+      "sma200": 1414.9933,
+      "sma50": 1342.2046
     },
     {
-      "close": 1267.7,
-      "session": "2026-07-28",
-      "sma200": 1405.9137,
-      "sma50": 1306.5433
+      "close": 1301.0,
+      "session": "2026-06-29",
+      "sma200": 1414.4563,
+      "sma50": 1341.6474
     },
     {
-      "close": 1292.9,
-      "session": "2026-07-30",
-      "sma200": 1405.0222,
-      "sma50": 1304.992
+      "close": 1308.0,
+      "session": "2026-07-01",
+      "sma200": 1413.8572,
+      "sma50": 1339.7687
     },
     {
-      "close": 1319.0,
-      "session": "2026-08-03",
-      "sma200": 1404.4934,
-      "sma50": 1303.5914
+      "close": 1304.0,
+      "session": "2026-07-03",
+      "sma200": 1413.1846,
+      "sma50": 1337.8367
+    },
+    {
+      "close": 1308.4,
+      "session": "2026-07-07",
+      "sma200": 1412.5951,
+      "sma50": 1336.5698
+    },
+    {
+      "close": 1279.8,
+      "session": "2026-07-09",
+      "sma200": 1411.4664,
+      "sma50": 1334.0597
+    },
+    {
+      "close": 1296.9,
+      "session": "2026-07-13",
+      "sma200": 1410.4593,
+      "sma50": 1330.1267
+    },
+    {
+      "close": 1295.5,
+      "session": "2026-07-15",
+      "sma200": 1409.3547,
+      "sma50": 1324.2851
+    },
+    {
+      "close": 1327.2,
+      "session": "2026-07-17",
+      "sma200": 1408.6357,
+      "sma50": 1318.9982
+    },
+    {
+      "close": 1303.7,
+      "session": "2026-07-21",
+      "sma200": 1408.0561,
+      "sma50": 1314.3705
+    },
+    {
+      "close": 1272.2,
+      "session": "2026-07-23",
+      "sma200": 1407.1714,
+      "sma50": 1310.7958
     },
     {
       "close": 1280.0,
-      "session": "2026-08-05",
-      "sma200": 1403.6278,
-      "sma50": 1300.8299
+      "session": "2026-07-27",
+      "sma200": 1406.3608,
+      "sma50": 1307.7942
     },
     {
-      "close": 1334.8,
-      "session": "2026-08-07",
-      "sma200": 1403.2391,
-      "sma50": 1300.139
+      "close": 1275.9,
+      "session": "2026-07-29",
+      "sma200": 1405.4498,
+      "sma50": 1305.4662
     },
     {
-      "close": 1323.9,
-      "session": "2026-08-11",
-      "sma200": 1402.4844,
-      "sma50": 1300.5821
+      "close": 1307.8,
+      "session": "2026-07-31",
+      "sma200": 1404.7557,
+      "sma50": 1304.0791
     },
     {
-      "close": 1317.0,
-      "session": "2026-08-13",
-      "sma200": 1401.1218,
-      "sma50": 1301.188
+      "close": 1290.9,
+      "session": "2026-08-04",
+      "sma200": 1404.0712,
+      "sma50": 1302.444
     },
     {
-      "close": 1316.0,
-      "session": "2026-08-17",
-      "sma200": 1399.8186,
-      "sma50": 1301.934
+      "close": 1325.0,
+      "session": "2026-08-06",
+      "sma200": 1403.405,
+      "sma50": 1300.3287
     },
     {
-      "close": 1311.0,
-      "session": "2026-08-19",
-      "sma200": 1398.1969,
-      "sma50": 1303.944
+      "close": 1327.3,
+      "session": "2026-08-10",
+      "sma200": 1402.9163,
+      "sma50": 1300.3826
     },
     {
-      "close": 1316.0,
-      "session": "2026-08-21",
-      "sma200": 1396.4483,
-      "sma50": 1306.092
+      "close": 1329.0,
+      "session": "2026-08-12",
+      "sma200": 1401.8291,
+      "sma50": 1300.9911
     },
     {
-      "close": 1317.0,
-      "session": "2026-08-25",
-      "sma200": 1394.7952,
-      "sma50": 1306.628
-    },
-    {
-      "close": 1282.2,
-      "session": "2026-08-27",
-      "sma200": 1392.9185,
-      "sma50": 1305.002
-    },
-    {
-      "close": 1277.0,
-      "session": "2026-08-31",
-      "sma200": 1390.9703,
-      "sma50": 1303.53
-    },
-    {
-      "close": 1313.1,
-      "session": "2026-09-02",
-      "sma200": 1389.1254,
-      "sma50": 1303.252
+      "close": 1310.0,
+      "session": "2026-08-14",
+      "sma200": 1400.4632,
+      "sma50": 1301.434
     },
     {
       "close": 1322.0,
-      "session": "2026-09-04",
-      "sma200": 1387.1686,
+      "session": "2026-08-18",
+      "sma200": 1399.0422,
       "sma50": 1303.108
     },
     {
-      "close": 1294.9,
-      "session": "2026-09-08",
-      "sma200": 1385.072,
-      "sma50": 1303.298
+      "close": 1313.2,
+      "session": "2026-08-20",
+      "sma200": 1397.2765,
+      "sma50": 1305.032
     },
     {
-      "close": 1274.0,
-      "session": "2026-09-10",
-      "sma200": 1382.5676,
-      "sma50": 1302.128
+      "close": 1309.8,
+      "session": "2026-08-24",
+      "sma200": 1395.5995,
+      "sma50": 1306.428
     },
     {
-      "close": 1235.3,
-      "session": "2026-09-15",
-      "sma200": 1379.6901,
-      "sma50": 1299.478
+      "close": 1298.0,
+      "session": "2026-08-26",
+      "sma200": 1393.9536,
+      "sma50": 1306.012
     },
     {
-      "close": 1243.9,
-      "session": "2026-09-17",
-      "sma200": 1376.6331,
-      "sma50": 1297.47
+      "close": 1287.0,
+      "session": "2026-08-28",
+      "sma200": 1391.9975,
+      "sma50": 1304.18
     },
     {
-      "close": 1247.4,
-      "session": "2026-09-21",
-      "sma200": 1373.4197,
-      "sma50": 1295.194
+      "close": 1309.0,
+      "session": "2026-09-01",
+      "sma200": 1390.0826,
+      "sma50": 1303.18
     },
     {
-      "close": 1248.0,
-      "session": "2026-09-23",
-      "sma200": 1370.3713,
-      "sma50": 1293.164
+      "close": 1302.5,
+      "session": "2026-09-03",
+      "sma200": 1388.1182,
+      "sma50": 1303.03
     },
     {
-      "close": 1226.0,
-      "session": "2026-09-25",
-      "sma200": 1367.296,
-      "sma50": 1290.226
+      "close": 1309.5,
+      "session": "2026-09-07",
+      "sma200": 1386.1596,
+      "sma50": 1303.278
     },
     {
-      "close": 1182.0,
-      "session": "2026-09-29",
-      "sma200": 1363.847,
-      "sma50": 1284.812
+      "close": 1279.0,
+      "session": "2026-09-09",
+      "sma200": 1383.9075,
+      "sma50": 1302.718
     },
     {
-      "close": 1167.7,
-      "session": "2026-10-01",
-      "sma200": 1360.3596,
-      "sma50": 1280.06
+      "close": 1257.5,
+      "session": "2026-09-11",
+      "sma200": 1381.1577,
+      "sma50": 1301.198
     },
     {
-      "close": 1218.0,
-      "session": "2026-10-06",
-      "sma200": 1356.9454,
-      "sma50": 1277.144
+      "close": 1240.0,
+      "session": "2026-09-16",
+      "sma200": 1378.227,
+      "sma50": 1298.11
     },
     {
-      "close": 1178.0,
-      "session": "2026-10-08",
-      "sma200": 1353.4527,
-      "sma50": 1273.904
+      "close": 1226.4,
+      "session": "2026-09-18",
+      "sma200": 1374.9841,
+      "sma50": 1296.402
     },
     {
-      "close": 1158.9,
-      "session": "2026-10-12",
-      "sma200": 1349.7258,
-      "sma50": 1269.112
+      "close": 1240.4,
+      "session": "2026-09-22",
+      "sma200": 1371.8272,
+      "sma50": 1294.064
     },
     {
-      "close": 1174.6,
-      "session": "2026-10-14",
-      "sma200": 1345.8021,
-      "sma50": 1263.402
+      "close": 1219.2,
+      "session": "2026-09-24",
+      "sma200": 1368.8087,
+      "sma50": 1291.638
     },
     {
-      "close": 1211.2,
-      "session": "2026-10-16",
-      "sma200": 1342.3606,
-      "sma50": 1260.508
+      "close": 1197.6,
+      "session": "2026-09-28",
+      "sma200": 1365.6165,
+      "sma50": 1287.634
     },
     {
-      "close": 1209.0,
-      "session": "2026-10-21",
-      "sma200": 1338.963,
-      "sma50": 1255.532
+      "close": 1187.0,
+      "session": "2026-09-30",
+      "sma200": 1362.1702,
+      "sma50": 1282.478
     },
     {
-      "close": 1190.0,
-      "session": "2026-10-23",
-      "sma200": 1335.3561,
-      "sma50": 1249.998
+      "close": 1186.4,
+      "session": "2026-10-05",
+      "sma200": 1358.6021,
+      "sma50": 1278.344
     },
     {
-      "close": 1196.2,
-      "session": "2026-10-27",
-      "sma200": 1331.5795,
-      "sma50": 1245.038
+      "close": 1207.7,
+      "session": "2026-10-07",
+      "sma200": 1355.2387,
+      "sma50": 1275.698
     },
     {
-      "close": 1167.4,
-      "session": "2026-10-29",
-      "sma200": 1327.849,
-      "sma50": 1239.026
+      "close": 1170.3,
+      "session": "2026-10-09",
+      "sma200": 1351.6178,
+      "sma50": 1271.792
     },
     {
-      "close": 1300.0,
-      "session": "2026-11-02",
-      "sma200": 1325.368,
-      "sma50": 1235.664
+      "close": 1166.7,
+      "session": "2026-10-13",
+      "sma200": 1347.7698,
+      "sma50": 1266.29
     },
     {
-      "close": 1311.0,
-      "session": "2026-11-04",
-      "sma200": 1323.738,
-      "sma50": 1235.458
+      "close": 1215.0,
+      "session": "2026-10-15",
+      "sma200": 1344.0597,
+      "sma50": 1261.884
     },
     {
-      "close": 1320.0,
-      "session": "2026-11-06",
-      "sma200": 1322.414,
-      "sma50": 1235.59
+      "close": 1202.0,
+      "session": "2026-10-19",
+      "sma200": 1340.6105,
+      "sma50": 1258.048
     },
     {
-      "close": 1335.4,
-      "session": "2026-11-11",
-      "sma200": 1321.1967,
-      "sma50": 1237.182
+      "close": 1184.5,
+      "session": "2026-10-22",
+      "sma200": 1337.222,
+      "sma50": 1252.676
+    },
+    {
+      "close": 1201.8,
+      "session": "2026-10-26",
+      "sma200": 1333.5234,
+      "sma50": 1247.454
+    },
+    {
+      "close": 1158.0,
+      "session": "2026-10-28",
+      "sma200": 1329.5153,
+      "sma50": 1241.998
+    },
+    {
+      "close": 1164.9,
+      "session": "2026-10-30",
+      "sma200": 1326.1871,
+      "sma50": 1235.884
+    },
+    {
+      "close": 1307.9,
+      "session": "2026-11-03",
+      "sma200": 1324.5649,
+      "sma50": 1235.558
+    },
+    {
+      "close": 1313.4,
+      "session": "2026-11-05",
+      "sma200": 1323.0745,
+      "sma50": 1235.53
+    },
+    {
+      "close": 1324.4,
+      "session": "2026-11-09",
+      "sma200": 1321.7756,
+      "sma50": 1236.118
     },
     {
       "close": 1339.7,
-      "session": "2026-11-13",
-      "sma200": 1320.6203,
-      "sma50": 1239.49
+      "session": "2026-11-12",
+      "sma200": 1320.8597,
+      "sma50": 1238.236
     },
     {
-      "close": 1367.0,
-      "session": "2026-11-17",
-      "sma200": 1320.2084,
-      "sma50": 1241.284
+      "close": 1344.8,
+      "session": "2026-11-16",
+      "sma200": 1320.3536,
+      "sma50": 1240.206
     },
     {
-      "close": 1375.6,
-      "session": "2026-11-19",
-      "sma200": 1320.132,
-      "sma50": 1243.566
+      "close": 1363.0,
+      "session": "2026-11-18",
+      "sma200": 1320.1248,
+      "sma50": 1242.494
     },
     {
-      "close": 1351.0,
-      "session": "2026-11-23",
-      "sma200": 1319.9002,
-      "sma50": 1246.048
+      "close": 1377.5,
+      "session": "2026-11-20",
+      "sma200": 1320.0682,
+      "sma50": 1244.926
     },
     {
-      "close": 1396.2,
-      "session": "2026-11-26",
-      "sma200": 1319.8858,
-      "sma50": 1250.39
+      "close": 1373.9,
+      "session": "2026-11-25",
+      "sma200": 1319.8248,
+      "sma50": 1247.946
     },
     {
-      "close": 1383.4,
-      "session": "2026-11-30",
-      "sma200": 1319.3129,
-      "sma50": 1255.854
+      "close": 1382.6,
+      "session": "2026-11-27",
+      "sma200": 1319.6464,
+      "sma50": 1252.892
     },
     {
-      "close": 1349.1,
-      "session": "2026-12-02",
-      "sma200": 1318.4995,
-      "sma50": 1260.54
+      "close": 1369.1,
+      "session": "2026-12-01",
+      "sma200": 1318.9746,
+      "sma50": 1258.436
     },
     {
-      "close": 1341.6,
-      "session": "2026-12-04",
-      "sma200": 1317.3527,
-      "sma50": 1264.61
+      "close": 1335.7,
+      "session": "2026-12-03",
+      "sma200": 1317.9036,
+      "sma50": 1262.726
+    },
+    {
+      "close": 1339.0,
+      "session": "2026-12-07",
+      "sma200": 1316.738,
+      "sma50": 1266.582
+    },
+    {
+      "close": 1324.9,
+      "session": "2026-12-09",
+      "sma200": 1315.7215,
+      "sma50": 1270.278
+    },
+    {
+      "close": 1284.7,
+      "session": "2026-12-11",
+      "sma200": 1314.3043,
+      "sma50": 1273.076
     }
   ],
   "schema_version": "technical-analysis-brief-v2",
@@ -3083,948 +3081,948 @@
     },
     "equity_curve": [
       {
-        "benchmark": 0.99696884,
-        "session": "2023-02-06",
-        "strategy": 1.0
-      },
-      {
-        "benchmark": 1.00210156,
+        "benchmark": 0.99131059,
         "session": "2023-02-13",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.04137309,
+        "benchmark": 1.03015923,
         "session": "2023-02-20",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.02129504,
+        "benchmark": 1.01029751,
         "session": "2023-02-27",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.03891455,
+        "benchmark": 1.02772705,
         "session": "2023-03-06",
         "strategy": 1.0
       },
       {
-        "benchmark": 0.98165713,
+        "benchmark": 0.97108631,
         "session": "2023-03-14",
         "strategy": 1.0
       },
       {
-        "benchmark": 0.97896129,
+        "benchmark": 0.96841938,
         "session": "2023-03-21",
         "strategy": 1.0
       },
       {
-        "benchmark": 0.96960173,
+        "benchmark": 0.95916084,
         "session": "2023-03-28",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.00990833,
+        "benchmark": 0.9990333,
         "session": "2023-04-06",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.02112251,
+        "benchmark": 1.01012683,
         "session": "2023-04-17",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.01704677,
+        "benchmark": 1.00609486,
         "session": "2023-04-24",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.05286768,
+        "benchmark": 1.04153004,
         "session": "2023-05-02",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.06947331,
+        "benchmark": 1.05795697,
         "session": "2023-05-09",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.05836689,
+        "benchmark": 1.04697004,
         "session": "2023-05-16",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.05869029,
+        "benchmark": 1.04728995,
         "session": "2023-05-23",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.08689862,
+        "benchmark": 1.07519441,
         "session": "2023-05-30",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.0693871,
+        "benchmark": 1.05787158,
         "session": "2023-06-06",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.08728678,
+        "benchmark": 1.07557851,
         "session": "2023-06-13",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.102922,
+        "benchmark": 1.09104536,
         "session": "2023-06-20",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.07676261,
+        "benchmark": 1.06516778,
         "session": "2023-06-27",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.1147401,
+        "benchmark": 1.1027362,
         "session": "2023-07-05",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.19377897,
+        "benchmark": 1.18092396,
         "session": "2023-07-12",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.22573966,
+        "benchmark": 1.21254047,
         "session": "2023-07-19",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.18049256,
+        "benchmark": 1.16778062,
         "session": "2023-07-26",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.1618709,
+        "benchmark": 1.14935936,
         "session": "2023-08-02",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.18002526,
+        "benchmark": 1.16731835,
         "session": "2023-08-09",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.18600673,
+        "benchmark": 1.17323552,
         "session": "2023-08-17",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.1629033,
+        "benchmark": 1.15038088,
         "session": "2023-08-24",
         "strategy": 1.0
       },
       {
-        "benchmark": 1.12876379,
+        "benchmark": 1.11660877,
         "session": "2023-08-31",
-        "strategy": 0.9801552
+        "strategy": 0.9801551
       },
       {
-        "benchmark": 1.14048746,
+        "benchmark": 1.1282063,
         "session": "2023-09-07",
         "strategy": 0.99033537
       },
       {
-        "benchmark": 1.15047619,
+        "benchmark": 1.13808736,
         "session": "2023-09-14",
-        "strategy": 1.00958647
+        "strategy": 1.00958658
       },
       {
-        "benchmark": 1.10435486,
+        "benchmark": 1.0924629,
         "session": "2023-09-22",
-        "strategy": 0.99914113
+        "strategy": 0.99914123
       },
       {
-        "benchmark": 1.09968887,
+        "benchmark": 1.08784704,
         "session": "2023-09-29",
         "strategy": 0.99491968
       },
       {
-        "benchmark": 1.07776535,
+        "benchmark": 1.06615961,
         "session": "2023-10-09",
-        "strategy": 0.97508486
+        "strategy": 0.97508485
       },
       {
-        "benchmark": 1.09924346,
+        "benchmark": 1.08740632,
         "session": "2023-10-16",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.06132866,
+        "benchmark": 1.04990002,
         "session": "2023-10-23",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.07291177,
+        "benchmark": 1.06135829,
         "session": "2023-10-31",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.08974706,
+        "benchmark": 1.07801229,
         "session": "2023-11-07",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.10505831,
+        "benchmark": 1.09315866,
         "session": "2023-11-15",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.11994744,
+        "benchmark": 1.10788758,
         "session": "2023-11-22",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.11490626,
+        "benchmark": 1.10290057,
         "session": "2023-11-30",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.15223476,
+        "benchmark": 1.1398271,
         "session": "2023-12-07",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.15556418,
+        "benchmark": 1.14312067,
         "session": "2023-12-14",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.20170915,
+        "benchmark": 1.18876862,
         "session": "2023-12-21",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.21221351,
+        "benchmark": 1.19915998,
         "session": "2023-12-29",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.22288206,
+        "benchmark": 1.20971365,
         "session": "2024-01-05",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.28560428,
+        "benchmark": 1.27176034,
         "session": "2024-01-12",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.28253266,
+        "benchmark": 1.2687218,
         "session": "2024-01-19",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.32021271,
+        "benchmark": 1.30599621,
         "session": "2024-01-30",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.33913495,
+        "benchmark": 1.32471469,
         "session": "2024-02-06",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.37411858,
+        "benchmark": 1.35932149,
         "session": "2024-02-13",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.37967573,
+        "benchmark": 1.36481891,
         "session": "2024-02-20",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.39339248,
+        "benchmark": 1.37838795,
         "session": "2024-02-27",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.4070389,
+        "benchmark": 1.39188754,
         "session": "2024-03-05",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.34323827,
+        "benchmark": 1.32877383,
         "session": "2024-03-13",
         "strategy": 0.97713847
       },
       {
-        "benchmark": 1.35409441,
+        "benchmark": 1.33951306,
         "session": "2024-03-20",
-        "strategy": 0.97841738
+        "strategy": 0.97841746
       },
       {
-        "benchmark": 1.39358007,
+        "benchmark": 1.37857353,
         "session": "2024-03-28",
-        "strategy": 1.01019146
+        "strategy": 1.01019154
       },
       {
-        "benchmark": 1.36942906,
+        "benchmark": 1.35468259,
         "session": "2024-04-05",
-        "strategy": 1.01019146
+        "strategy": 1.01019154
       },
       {
-        "benchmark": 1.37386065,
+        "benchmark": 1.35906645,
         "session": "2024-04-15",
-        "strategy": 1.01019146
+        "strategy": 1.01019154
       },
       {
-        "benchmark": 1.36870221,
+        "benchmark": 1.35396367,
         "session": "2024-04-23",
-        "strategy": 1.01019146
+        "strategy": 1.01019154
       },
       {
-        "benchmark": 1.37590067,
+        "benchmark": 1.3610845,
         "session": "2024-04-30",
-        "strategy": 1.01019146
+        "strategy": 1.01019154
       },
       {
-        "benchmark": 1.33045949,
+        "benchmark": 1.31613254,
         "session": "2024-05-08",
         "strategy": 0.9967661
       },
       {
-        "benchmark": 1.32832562,
+        "benchmark": 1.31402187,
         "session": "2024-05-15",
-        "strategy": 0.99516743
+        "strategy": 0.9951676
       },
       {
-        "benchmark": 1.39376767,
+        "benchmark": 1.3787591,
         "session": "2024-05-23",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.33636808,
+        "benchmark": 1.32197761,
         "session": "2024-05-30",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.34269889,
+        "benchmark": 1.32824026,
         "session": "2024-06-06",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.37425936,
+        "benchmark": 1.35946087,
         "session": "2024-06-13",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.36389544,
+        "benchmark": 1.34920855,
         "session": "2024-06-21",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.46819014,
+        "benchmark": 1.45238017,
         "session": "2024-06-28",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.48997287,
+        "benchmark": 1.47392823,
         "session": "2024-07-05",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.49756993,
+        "benchmark": 1.48144347,
         "session": "2024-07-12",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.40748454,
+        "benchmark": 1.39232826,
         "session": "2024-07-22",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.42570321,
+        "benchmark": 1.41035063,
         "session": "2024-07-29",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.35744736,
+        "benchmark": 1.34283002,
         "session": "2024-08-05",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.36992163,
+        "benchmark": 1.35516973,
         "session": "2024-08-12",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.40781477,
+        "benchmark": 1.39265494,
         "session": "2024-08-20",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.41204972,
+        "benchmark": 1.39684429,
         "session": "2024-08-27",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.42021361,
+        "benchmark": 1.40492026,
         "session": "2024-09-03",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.37541795,
+        "benchmark": 1.36060709,
         "session": "2024-09-10",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.38555824,
+        "benchmark": 1.37063808,
         "session": "2024-09-17",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.40162716,
+        "benchmark": 1.38653397,
         "session": "2024-09-24",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.37852351,
+        "benchmark": 1.3636791,
         "session": "2024-10-01",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.29361429,
+        "benchmark": 1.27968421,
         "session": "2024-10-09",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.27429844,
+        "benchmark": 1.26057648,
         "session": "2024-10-16",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.25966469,
+        "benchmark": 1.24610008,
         "session": "2024-10-23",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.26472302,
+        "benchmark": 1.25110405,
         "session": "2024-10-30",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.24726573,
+        "benchmark": 1.23383487,
         "session": "2024-11-06",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.17828442,
+        "benchmark": 1.16559625,
         "session": "2024-11-13",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.19084791,
+        "benchmark": 1.17802434,
         "session": "2024-11-22",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.21606887,
+        "benchmark": 1.20297383,
         "session": "2024-11-29",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.23427897,
+        "benchmark": 1.22098771,
         "session": "2024-12-06",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.19785889,
+        "benchmark": 1.18496005,
         "session": "2024-12-13",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.13428885,
+        "benchmark": 1.12207432,
         "session": "2024-12-20",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.13937046,
+        "benchmark": 1.12710145,
         "session": "2024-12-30",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.14624054,
+        "benchmark": 1.13389732,
         "session": "2025-01-06",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.16680316,
+        "benchmark": 1.15423862,
         "session": "2025-01-13",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.22853828,
+        "benchmark": 1.21530896,
         "session": "2025-01-20",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.15692172,
+        "benchmark": 1.14446359,
         "session": "2025-01-27",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.19009499,
+        "benchmark": 1.17727964,
         "session": "2025-02-01",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.19207127,
+        "benchmark": 1.17923465,
         "session": "2025-02-07",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.14553466,
+        "benchmark": 1.13319915,
         "session": "2025-02-14",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.15579245,
+        "benchmark": 1.14334648,
         "session": "2025-02-21",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.10224474,
+        "benchmark": 1.09037539,
         "session": "2025-03-03",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.16543867,
+        "benchmark": 1.15288871,
         "session": "2025-03-10",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.16586206,
+        "benchmark": 1.15330754,
         "session": "2025-03-18",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.20971662,
+        "benchmark": 1.19668998,
         "session": "2025-03-25",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.17743741,
+        "benchmark": 1.16475848,
         "session": "2025-04-02",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.11551412,
+        "benchmark": 1.10350188,
         "session": "2025-04-09",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.21917455,
+        "benchmark": 1.20604595,
         "session": "2025-04-21",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.28815598,
+        "benchmark": 1.27428479,
         "session": "2025-04-28",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.33718647,
+        "benchmark": 1.32278719,
         "session": "2025-05-06",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.33229279,
+        "benchmark": 1.3179461,
         "session": "2025-05-13",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.3406685,
+        "benchmark": 1.32623161,
         "session": "2025-05-20",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.33831574,
+        "benchmark": 1.32390431,
         "session": "2025-05-27",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.32269385,
+        "benchmark": 1.30845052,
         "session": "2025-06-03",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.35374947,
+        "benchmark": 1.33917183,
         "session": "2025-06-10",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.34687962,
+        "benchmark": 1.33237585,
         "session": "2025-06-17",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.36532493,
+        "benchmark": 1.35062253,
         "session": "2025-06-24",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.43835302,
+        "benchmark": 1.42286435,
         "session": "2025-07-01",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.44701087,
+        "benchmark": 1.43142908,
         "session": "2025-07-08",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.3978864,
+        "benchmark": 1.38283348,
         "session": "2025-07-15",
         "strategy": 1.00770695
       },
       {
-        "benchmark": 1.3295637,
+        "benchmark": 1.3152465,
         "session": "2025-07-22",
         "strategy": 0.99590365
       },
       {
-        "benchmark": 1.33361024,
+        "benchmark": 1.31924959,
         "session": "2025-07-29",
-        "strategy": 0.9989347
+        "strategy": 0.99893478
       },
       {
-        "benchmark": 1.30970673,
+        "benchmark": 1.29560337,
         "session": "2025-08-05",
         "strategy": 0.98102988
       },
       {
-        "benchmark": 1.2990726,
+        "benchmark": 1.28508375,
         "session": "2025-08-12",
-        "strategy": 0.97306444
+        "strategy": 0.97306443
       },
       {
-        "benchmark": 1.3350628,
+        "benchmark": 1.32068639,
         "session": "2025-08-20",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.30945761,
+        "benchmark": 1.29535693,
         "session": "2025-08-28",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.28432472,
+        "benchmark": 1.27049467,
         "session": "2025-09-04",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.30700104,
+        "benchmark": 1.29292681,
         "session": "2025-09-11",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.33695241,
+        "benchmark": 1.32255565,
         "session": "2025-09-18",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.29670224,
+        "benchmark": 1.28273891,
         "session": "2025-09-25",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.28819862,
+        "benchmark": 1.27432686,
         "session": "2025-10-03",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.30548916,
+        "benchmark": 1.29143121,
         "session": "2025-10-10",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.33865328,
+        "benchmark": 1.3242382,
         "session": "2025-10-17",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.40224105,
+        "benchmark": 1.38714124,
         "session": "2025-10-27",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.402808,
+        "benchmark": 1.38770209,
         "session": "2025-11-03",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.4110282,
+        "benchmark": 1.39583377,
         "session": "2025-11-11",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.43559403,
+        "benchmark": 1.42013506,
         "session": "2025-11-18",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.45477431,
+        "benchmark": 1.4391088,
         "session": "2025-11-25",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.46101034,
+        "benchmark": 1.44527769,
         "session": "2025-12-02",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.44504246,
+        "benchmark": 1.42948175,
         "session": "2025-12-09",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.45723099,
+        "benchmark": 1.44153904,
         "session": "2025-12-16",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.48406441,
+        "benchmark": 1.46808349,
         "session": "2025-12-23",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.4837811,
+        "benchmark": 1.46780324,
         "session": "2025-12-31",
         "strategy": 0.99852269
       },
       {
-        "benchmark": 1.42123234,
+        "benchmark": 1.40592803,
         "session": "2026-01-07",
         "strategy": 0.99319524
       },
       {
-        "benchmark": 1.37833661,
+        "benchmark": 1.36349421,
         "session": "2026-01-14",
         "strategy": 0.96321856
       },
       {
-        "benchmark": 1.32712613,
+        "benchmark": 1.31283518,
         "session": "2026-01-21",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.3142762,
+        "benchmark": 1.30012363,
         "session": "2026-01-29",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.36378605,
+        "benchmark": 1.34910034,
         "session": "2026-02-05",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.36898262,
+        "benchmark": 1.35424095,
         "session": "2026-02-12",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.33175585,
+        "benchmark": 1.31741505,
         "session": "2026-02-19",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.32920485,
+        "benchmark": 1.31489152,
         "session": "2026-02-26",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.32731511,
+        "benchmark": 1.31302213,
         "session": "2026-03-06",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.30454435,
+        "benchmark": 1.29049658,
         "session": "2026-03-13",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.33638557,
+        "benchmark": 1.32199492,
         "session": "2026-03-20",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.26977416,
+        "benchmark": 1.2561008,
         "session": "2026-03-30",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.27345908,
+        "benchmark": 1.25974603,
         "session": "2026-04-08",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.26920732,
+        "benchmark": 1.25554007,
         "session": "2026-04-16",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.26930176,
+        "benchmark": 1.25563348,
         "session": "2026-04-23",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.35188105,
+        "benchmark": 1.33732354,
         "session": "2026-04-30",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.35603826,
+        "benchmark": 1.34143598,
         "session": "2026-05-08",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.26268787,
+        "benchmark": 1.24909081,
         "session": "2026-05-15",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.27978943,
+        "benchmark": 1.26600822,
         "session": "2026-05-22",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.24719239,
+        "benchmark": 1.2337622,
         "session": "2026-06-01",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.19913868,
+        "benchmark": 1.18622595,
         "session": "2026-06-08",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.24061917,
+        "benchmark": 1.22725976,
         "session": "2026-06-15",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.25912879,
+        "benchmark": 1.24557006,
         "session": "2026-06-22",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.22818452,
+        "benchmark": 1.21495901,
         "session": "2026-06-30",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.24194809,
+        "benchmark": 1.22857437,
         "session": "2026-07-07",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.22733021,
+        "benchmark": 1.2141139,
         "session": "2026-07-14",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.23748672,
+        "benchmark": 1.22416105,
         "session": "2026-07-21",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.20331512,
+        "benchmark": 1.19035741,
         "session": "2026-07-28",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.22533689,
+        "benchmark": 1.21214204,
         "session": "2026-08-04",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.25666086,
+        "benchmark": 1.24312871,
         "session": "2026-08-11",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.25485734,
+        "benchmark": 1.24134461,
         "session": "2026-08-18",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.25011128,
+        "benchmark": 1.23664966,
         "session": "2026-08-25",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.24251759,
+        "benchmark": 1.22913774,
         "session": "2026-09-01",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.22913373,
+        "benchmark": 1.215898,
         "session": "2026-09-08",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.17702201,
+        "benchmark": 1.16434744,
         "session": "2026-09-16",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.1846157,
+        "benchmark": 1.17185936,
         "session": "2026-09-23",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.12671381,
+        "benchmark": 1.11458097,
         "session": "2026-09-30",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.11817091,
+        "benchmark": 1.10613007,
         "session": "2026-10-08",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.15329173,
+        "benchmark": 1.14087269,
         "session": "2026-10-15",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.12956145,
+        "benchmark": 1.11739794,
         "session": "2026-10-23",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.10573627,
+        "benchmark": 1.09382932,
         "session": "2026-10-30",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.25295892,
+        "benchmark": 1.23946663,
         "session": "2026-11-06",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.2764994,
+        "benchmark": 1.26275362,
         "session": "2026-11-16",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.28238447,
+        "benchmark": 1.26857531,
         "session": "2026-11-23",
         "strategy": 0.93006176
       },
       {
-        "benchmark": 1.29956517,
+        "benchmark": 1.28557101,
         "session": "2026-12-01",
+        "strategy": 0.93006176
+      },
+      {
+        "benchmark": 1.24613343,
+        "session": "2026-12-08",
         "strategy": 0.93006176
       }
     ],
@@ -4041,34 +4039,34 @@
       {
         "entry_price": 1213.233365,
         "entry_session": "2023-08-29",
-        "exit_price": 1224.866753,
+        "exit_price": 1224.866877,
         "exit_reason": "rule_state_off",
         "exit_session": "2023-09-12",
-        "net_return": 0.0095887465
+        "net_return": 0.0095888488
       },
       {
-        "entry_price": 1175.605081,
+        "entry_price": 1175.605205,
         "entry_session": "2023-09-22",
         "exit_price": 1137.823816,
         "exit_reason": "rule_state_off",
         "exit_session": "2023-10-10",
-        "net_return": -0.0321377187
+        "net_return": -0.0321378203
       },
       {
-        "entry_price": 1424.679001,
+        "entry_price": 1424.678878,
         "entry_session": "2024-03-14",
         "exit_price": 1472.873951,
         "exit_reason": "rule_state_off",
         "exit_session": "2024-03-28",
-        "net_return": 0.0338286377
+        "net_return": 0.0338287269
       },
       {
         "entry_price": 1420.522813,
         "entry_session": "2024-05-06",
-        "exit_price": 1417.032305,
+        "exit_price": 1417.032185,
         "exit_reason": "rule_state_off",
         "exit_session": "2024-05-22",
-        "net_return": -0.0024571999
+        "net_return": -0.0024572842
       },
       {
         "entry_price": 1417.301351,
@@ -4089,52 +4087,52 @@
     ],
     "metrics": {
       "holdout": {
-        "benchmark_return": 0.2646328839,
-        "cagr": -0.0187380681,
-        "expectancy": -0.0114749075,
+        "benchmark_return": 0.1983227444,
+        "cagr": -0.0187380686,
+        "expectancy": -0.0114749066,
         "exposure": 0.0740740741,
-        "max_drawdown": 0.0806869291,
-        "net_return": -0.0699382387,
-        "profit_factor": 0.3867338603,
+        "max_drawdown": 0.0806869308,
+        "net_return": -0.0699382405,
+        "profit_factor": 0.3867349257,
         "sessions": 945,
-        "sharpe": -0.3683314635,
-        "sortino": -0.1687869464,
+        "sharpe": -0.3683319896,
+        "sortino": -0.1687869248,
         "trades": 6,
         "turnover": 0.0126984127,
         "win_rate": 0.3333333333,
         "years": 3.833
       },
       "training": {
-        "benchmark_return": 2.4898203181,
-        "cagr": -0.0044381837,
-        "expectancy": -0.0016020998,
+        "benchmark_return": 2.7566990955,
+        "cagr": -0.004431882,
+        "expectancy": -0.0016021021,
         "exposure": 0.0751322751,
-        "max_drawdown": 0.2040012774,
-        "net_return": -0.0336063365,
-        "profit_factor": 0.8905213749,
+        "max_drawdown": 0.2040010707,
+        "net_return": -0.0336063348,
+        "profit_factor": 0.8905209977,
         "sessions": 1890,
-        "sharpe": -0.0246629492,
-        "sortino": -0.0107391189,
+        "sharpe": -0.024662951,
+        "sortino": -0.0107391164,
         "trades": 16,
         "turnover": 0.0169312169,
         "win_rate": 0.5,
-        "years": 7.6851
+        "years": 7.6961
       },
       "validation": {
-        "benchmark_return": 0.7657047433,
-        "cagr": 0.0545210465,
-        "expectancy": 0.0173068438,
+        "benchmark_return": 0.7741324308,
+        "cagr": 0.0546823033,
+        "expectancy": 0.0173068525,
         "exposure": 0.1248677249,
-        "max_drawdown": 0.1412279878,
-        "net_return": 0.2244152296,
-        "profit_factor": 6.8000077241,
+        "max_drawdown": 0.1412277049,
+        "net_return": 0.2244153707,
+        "profit_factor": 6.8000389862,
         "sessions": 945,
-        "sharpe": 0.587140794,
-        "sortino": 0.284406614,
+        "sharpe": 0.5871412383,
+        "sortino": 0.2844068471,
         "trades": 12,
         "turnover": 0.0253968254,
         "win_rate": 0.8333333333,
-        "years": 3.8138
+        "years": 3.8029
       }
     },
     "neighbor_holdout_ratio": 0.0,
@@ -4145,26 +4143,26 @@
     "qualified": false,
     "regime_matrix": [
       {
-        "annualized_return": -0.04353577,
-        "sessions": 342,
+        "annualized_return": -0.03086983,
+        "sessions": 347,
         "trend": "ABOVE 200D",
         "volatility": "LOW VOL"
       },
       {
-        "annualized_return": 0.04273689,
-        "sessions": 198,
+        "annualized_return": 0.02197166,
+        "sessions": 195,
         "trend": "ABOVE 200D",
         "volatility": "HIGH VOL"
       },
       {
-        "annualized_return": -0.01639034,
-        "sessions": 131,
+        "annualized_return": -0.01704054,
+        "sessions": 126,
         "trend": "BELOW 200D",
         "volatility": "LOW VOL"
       },
       {
-        "annualized_return": -0.03120998,
-        "sessions": 274,
+        "annualized_return": -0.03087196,
+        "sessions": 277,
         "trend": "BELOW 200D",
         "volatility": "HIGH VOL"
       }
@@ -4173,26 +4171,26 @@
     "score": 66.72,
     "stress": {
       "15": {
-        "holdout_return": -0.0699382387,
-        "validation_return": 0.2244152296
+        "holdout_return": -0.0699382405,
+        "validation_return": 0.2244153707
       },
       "30": {
-        "holdout_return": -0.0865666617,
-        "validation_return": 0.1810243758
+        "holdout_return": -0.0865666634,
+        "validation_return": 0.1810245119
       },
       "60": {
-        "holdout_return": -0.119008798,
-        "validation_return": 0.0986219895
+        "holdout_return": -0.1190087996,
+        "validation_return": 0.0986221161
       }
     },
     "trade_profile": {
-      "average_loser": -0.0280667073,
-      "average_winner": 0.0217086921,
+      "average_loser": -0.0280667537,
+      "average_winner": 0.0217087879,
       "completed_trades": 6,
       "median_holding_sessions": 10,
-      "median_loser": -0.020624753,
-      "median_winner": 0.0217086921,
-      "payoff_ratio": 0.7734677206,
+      "median_loser": -0.0206248038,
+      "median_winner": 0.0217087879,
+      "payoff_ratio": 0.7734698513,
       "success_rate": 0.3333333333
     }
   },
@@ -4203,7 +4201,7 @@
       "label": "FIXED REGISTRY"
     },
     {
-      "count": 9,
+      "count": 11,
       "label": "TRAINING ACTIVE"
     },
     {
@@ -4228,22 +4226,22 @@
   "verdict": "NO ROBUST EDGE",
   "windows": {
     "holdout": {
-      "end": "2026-12-07",
+      "end": "2026-12-14",
       "purpose": "untouched final gate",
       "sessions": 945,
-      "start": "2023-02-06"
+      "start": "2023-02-13"
     },
     "training": {
-      "end": "2019-04-11",
+      "end": "2019-04-22",
       "purpose": "eligibility",
       "sessions": 1890,
-      "start": "2011-08-04"
+      "start": "2011-08-11"
     },
     "validation": {
-      "end": "2023-02-03",
+      "end": "2023-02-10",
       "purpose": "selection",
       "sessions": 945,
-      "start": "2019-04-12"
+      "start": "2019-04-23"
     }
   }
 }
